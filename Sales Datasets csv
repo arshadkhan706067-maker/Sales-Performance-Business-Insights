@@ -1,0 +1,801 @@
+Order_ID,Order_Date,Region,City,Category,Product,Salesperson,Quantity,Unit_Price,Discount,Sales,Profit,Customer_Rating,Payment_Method,Month,Month_No,Profit_Margin_%
+1001,2025-04-13,West,Ahmedabad,Office,Printer,Simran,2,20727.55,0.0,41455.1,15175.05,4.3,Debit Card,Apr,4,36.61
+1002,2025-11-05,West,Surat,Accessories,USB Cable,Arjun,5,340.92,0.1,1534.14,357.77,,UPI,Nov,11,23.32
+1003,2025-02-18,East,Patna,Electronics,Smartwatch,Rahul,7,17593.21,0.05,116994.85,22411.27,4.1,Credit Card,Feb,2,19.16
+1004,2025-11-03,East,Kolkata,Electronics,Smartwatch,Priya,6,17104.13,0.15,87231.06,26770.58,3.3,UPI,Nov,11,30.69
+1005,2025-04-02,South,Hyderabad,Office,Office Chair,Priya,6,5687.77,0.05,32420.29,10901.75,3.9,UPI,Apr,4,33.63
+1006,2025-11-06,North,Jaipur,Office,Monitor,Rohit,4,18669.06,0.1,67208.62,10669.38,4.9,UPI,Nov,11,15.88
+1007,2025-09-09,North,Chandigarh,Accessories,Mouse,Aman,5,1105.51,0.1,4974.8,737.96,3.3,UPI,Sep,9,14.83
+1008,2025-03-06,North,Delhi,Office,Office Chair,Arjun,7,10869.76,0.15,64675.07,13604.68,4.5,Debit Card,Mar,3,21.04
+1009,2025-09-18,West,Pune,Electronics,Headphones,Anjali,4,6980.26,0.05,26524.99,9674.88,3.5,Debit Card,Sep,9,36.47
+1010,2025-08-02,West,Mumbai,Home Appliances,Microwave,Rahul,1,17698.67,0.1,15928.8,5150.79,3.4,UPI,Aug,8,32.34
+1011,2025-07-26,South,Chennai,Home Appliances,Microwave,Rohit,7,7471.44,0.05,49685.08,12163.6,3.7,Credit Card,Jul,7,24.48
+1012,2025-06-20,North,Delhi,Electronics,Headphones,Simran,4,5924.54,0.15,20143.44,3747.71,4.3,Debit Card,Jun,6,18.61
+1013,2025-10-11,West,Surat,Home Appliances,Washing Machine,Arjun,2,42495.01,0.0,84990.02,25028.59,4.0,Debit Card,Oct,10,29.45
+1014,2025-04-26,South,Hyderabad,Electronics,Smartwatch,Rohit,6,10778.39,0.05,61436.82,21578.6,4.4,UPI,Apr,4,35.12
+1015,2025-11-11,South,Kochi,Home Appliances,Air Cooler,Anjali,1,10363.56,0.05,9845.38,3157.9,4.7,UPI,Nov,11,32.07
+1016,2025-03-22,North,Jaipur,Home Appliances,Washing Machine,Priya,8,23255.93,0.15,158140.32,51001.07,4.7,UPI,Mar,3,32.25
+1017,2025-08-06,West,Surat,Home Appliances,Microwave,Rohit,3,18424.29,0.05,52509.23,9832.17,4.3,Credit Card,Aug,8,18.72
+1018,2025-08-28,West,Mumbai,Electronics,Smartphone,Rahul,3,41919.95,0.1,113183.86,24604.42,4.1,UPI,Aug,8,21.74
+1019,2025-05-27,South,Hyderabad,Electronics,Laptop,Simran,7,62890.74,0.15,374199.9,129845.48,3.7,Net Banking,May,5,34.7
+1020,2025-10-25,North,Chandigarh,Electronics,Smartwatch,Aman,4,11105.61,0.05,42201.32,5946.13,3.9,Net Banking,Oct,10,14.09
+1021,2025-02-06,West,Ahmedabad,Electronics,Headphones,Anjali,8,5962.43,0.15,40544.52,6774.96,4.4,UPI,Feb,2,16.71
+1022,2025-04-14,East,Patna,Home Appliances,Refrigerator,Rahul,5,54857.58,0.05,260573.5,79921.19,4.8,Credit Card,Apr,4,30.67
+1023,2025-07-27,West,Surat,Office,Printer,Priya,8,18359.56,0.1,132188.83,29621.94,4.3,Credit Card,Jul,7,22.41
+1024,2025-01-22,North,Jaipur,Accessories,Power Bank,Rohit,3,3654.55,0.05,10415.47,3082.78,4.6,Debit Card,Jan,1,29.6
+1025,2025-11-13,South,Kochi,Electronics,Laptop,Anjali,4,46962.17,0.15,159671.38,24119.5,4.0,UPI,Nov,11,15.11
+1026,2025-12-15,South,Bengaluru,Home Appliances,Air Cooler,Rahul,7,16236.11,0.05,107970.13,36081.6,4.5,UPI,Dec,12,33.42
+1027,2025-05-08,South,Chennai,Accessories,USB Cable,Arjun,6,1126.52,0.0,6759.12,1570.81,4.7,Debit Card,May,5,23.24
+1028,2025-10-26,East,Patna,Electronics,Headphones,Arjun,2,4054.51,0.15,6892.67,1108.49,4.1,Credit Card,Oct,10,16.08
+1029,2025-02-05,West,Mumbai,Electronics,Smartphone,Rahul,4,46219.08,0.15,157144.87,58673.49,3.2,Debit Card,Feb,2,37.34
+1030,2025-06-02,North,Jaipur,Electronics,Smartphone,Priya,1,48997.4,0.0,48997.4,8945.74,5.0,Credit Card,Jun,6,18.26
+1031,2025-04-11,East,Kolkata,Electronics,Smartwatch,Anjali,4,12154.8,0.15,41326.32,13776.08,5.0,UPI,Apr,4,33.33
+1032,2025-09-26,West,Pune,Electronics,Laptop,Aman,3,62946.94,0.05,179398.78,64793.54,3.7,UPI,Sep,9,36.12
+1033,2025-11-14,West,Mumbai,Office,Printer,Anjali,1,10985.77,0.05,10436.48,3365.25,4.2,Credit Card,Nov,11,32.25
+1034,2025-03-10,East,Patna,Electronics,Smartphone,Rohit,5,27306.83,0.0,136534.15,40680.2,4.4,UPI,Mar,3,29.79
+1035,2025-04-04,West,Surat,Electronics,Smartwatch,Simran,8,4016.43,0.15,27311.72,8108.49,5.0,UPI,Apr,4,29.69
+1036,2025-11-21,West,Surat,Home Appliances,Washing Machine,Anjali,8,57470.58,0.15,390799.94,86723.79,3.8,UPI,Nov,11,22.19
+1037,2025-12-02,East,Kolkata,Accessories,Webcam,Priya,8,8551.73,0.1,61572.46,14924.67,4.2,Cash,Dec,12,24.24
+1038,2025-11-19,West,Surat,Accessories,Webcam,Rahul,4,3554.71,0.0,14218.84,5340.98,4.0,UPI,Nov,11,37.56
+1039,2025-08-03,North,Chandigarh,Home Appliances,Washing Machine,Anjali,2,22884.33,0.05,43480.23,11346.21,3.5,Net Banking,Aug,8,26.1
+1040,2025-08-05,West,Mumbai,Home Appliances,Refrigerator,Arjun,8,58777.66,0.1,423199.15,86503.83,4.8,UPI,Aug,8,20.44
+1041,2025-04-06,South,Chennai,Home Appliances,Air Cooler,Arjun,5,11147.93,0.1,50165.69,16194.65,4.4,Credit Card,Apr,4,32.28
+1042,2025-12-08,South,Hyderabad,Home Appliances,Air Cooler,Anjali,3,17502.5,0.0,52507.5,15928.92,2.9,Net Banking,Dec,12,30.34
+1043,2025-02-21,East,Patna,Electronics,Laptop,Arjun,1,58194.48,0.1,52375.03,17228.52,5.0,Net Banking,Feb,2,32.89
+1044,2025-03-15,West,Mumbai,Electronics,Headphones,Aman,8,4097.42,0.0,32779.36,5990.55,4.3,Debit Card,Mar,3,18.28
+1045,2025-01-29,North,Lucknow,Home Appliances,Refrigerator,Rahul,4,41678.9,0.05,158379.82,25681.84,3.1,Debit Card,Jan,1,16.22
+1046,2025-12-30,East,Patna,Electronics,Headphones,Priya,3,1956.14,0.05,5575.0,1576.34,4.7,Credit Card,Dec,12,28.28
+1047,2025-11-13,West,Ahmedabad,Office,Printer,Priya,1,12462.65,0.05,11839.52,3687.17,3.9,Net Banking,Nov,11,31.14
+1048,2025-06-22,West,Mumbai,Electronics,Smartwatch,Arjun,3,10679.37,0.15,27232.39,8694.82,4.4,Debit Card,Jun,6,31.93
+1049,2025-02-16,East,Bhubaneswar,Electronics,Laptop,Aman,6,73240.11,0.05,417468.63,84786.14,4.0,UPI,Feb,2,20.31
+1050,2025-01-08,North,Chandigarh,Home Appliances,Washing Machine,Simran,4,30717.0,0.0,122868.0,17956.57,3.8,Net Banking,Jan,1,14.61
+1051,2025-05-25,North,Delhi,Accessories,Webcam,Neha,5,3532.18,0.15,15011.76,2741.01,3.4,Net Banking,May,5,18.26
+1052,2025-09-08,North,Lucknow,Home Appliances,Washing Machine,Arjun,8,52801.03,0.2,337926.59,97857.68,5.0,Debit Card,Sep,9,28.96
+1053,2025-12-08,West,Mumbai,Accessories,USB Cable,Simran,7,188.66,0.05,1254.59,459.77,4.2,Net Banking,Dec,12,36.65
+1054,2025-09-16,East,Kolkata,Office,Monitor,Aman,1,30940.48,0.05,29393.46,9723.04,4.3,UPI,Sep,9,33.08
+1055,2025-07-24,North,Delhi,Office,Office Chair,Priya,7,5937.93,0.0,41565.51,9095.47,5.0,Credit Card,Jul,7,21.88
+1056,2025-02-23,West,Pune,Accessories,Mouse,Neha,7,1933.89,0.0,13537.23,2690.76,4.2,Debit Card,Feb,2,19.88
+1057,2025-03-16,North,Jaipur,Office,Monitor,Arjun,2,17465.86,0.1,31438.55,7760.43,4.2,Credit Card,Mar,3,24.68
+1058,2025-12-01,South,Hyderabad,Home Appliances,Refrigerator,Priya,4,67728.43,0.05,257368.03,45785.27,3.9,Debit Card,Dec,12,17.79
+1059,2025-03-10,West,Mumbai,Electronics,Smartphone,Anjali,8,39236.24,0.05,298195.42,74863.98,5.0,Credit Card,Mar,3,25.11
+1060,2025-01-08,North,Chandigarh,Electronics,Headphones,Rahul,3,7145.36,0.1,19292.47,6533.26,3.5,UPI,Jan,1,33.86
+1061,2025-10-04,North,Chandigarh,Electronics,Smartphone,Rohit,1,15814.21,0.1,14232.79,4192.44,3.4,UPI,Oct,10,29.46
+1062,2025-05-01,East,Ranchi,Accessories,Power Bank,Aman,1,2007.32,0.05,1906.95,355.67,3.5,Debit Card,May,5,18.65
+1063,2025-06-29,North,Lucknow,Accessories,USB Cable,Rahul,7,799.17,0.1,5034.77,1042.58,4.3,Cash,Jun,6,20.71
+1064,2025-08-27,North,Jaipur,Home Appliances,Microwave,Arjun,8,12957.46,0.05,98476.7,28504.26,3.7,UPI,Aug,8,28.95
+1065,2025-09-30,North,Jaipur,Home Appliances,Refrigerator,Simran,4,65073.73,0.05,247280.17,72892.0,3.9,Credit Card,Sep,9,29.48
+1066,2025-02-03,East,Ranchi,Home Appliances,Microwave,Anjali,5,12681.59,0.05,60237.55,13552.24,5.0,Credit Card,Feb,2,22.5
+1067,2025-11-11,West,Mumbai,Accessories,Mouse,Simran,6,664.63,0.05,3788.39,996.06,4.5,UPI,Nov,11,26.29
+1068,2025-04-04,North,Lucknow,Accessories,USB Cable,Neha,8,734.6,0.05,5582.96,997.9,4.2,UPI,Apr,4,17.87
+1069,2025-04-28,East,Ranchi,Home Appliances,Refrigerator,Rahul,1,48842.8,0.1,43958.52,13659.17,3.5,Credit Card,Apr,4,31.07
+1070,2025-09-16,North,Jaipur,Home Appliances,Refrigerator,Rohit,4,27851.87,0.05,105837.11,22829.36,4.2,UPI,Sep,9,21.57
+1071,2025-04-11,North,Delhi,Home Appliances,Air Cooler,Priya,3,13273.22,0.05,37828.68,5935.81,4.3,Net Banking,Apr,4,15.69
+1072,2025-02-04,West,Surat,Home Appliances,Air Cooler,Aman,3,15378.17,0.15,39214.33,13003.84,3.8,UPI,Feb,2,33.16
+1073,2025-06-14,West,Ahmedabad,Office,Monitor,Aman,5,17688.42,0.1,79597.89,17199.85,5.0,Net Banking,Jun,6,21.61
+1074,2025-12-19,West,Ahmedabad,Home Appliances,Refrigerator,Rohit,7,65480.86,0.1,412529.42,150165.42,3.9,UPI,Dec,12,36.4
+1075,2025-07-17,West,Ahmedabad,Office,Monitor,Arjun,7,11760.35,0.15,69974.08,18270.12,4.4,Net Banking,Jul,7,26.11
+1076,2025-04-07,East,Patna,Office,Monitor,Simran,2,13522.7,0.1,24340.86,4127.63,5.0,Credit Card,Apr,4,16.96
+1077,2025-06-08,South,Bengaluru,Electronics,Smartwatch,Rahul,8,10285.47,0.0,82283.76,26740.55,4.6,Debit Card,Jun,6,32.5
+1078,2025-10-19,East,Patna,Electronics,Headphones,Simran,8,7721.71,0.1,55596.31,15777.99,4.6,Credit Card,Oct,10,28.38
+1079,2025-12-29,North,Delhi,Electronics,Smartphone,Arjun,7,38292.53,0.1,241242.94,57340.77,4.8,Credit Card,Dec,12,23.77
+1080,2025-02-20,West,Surat,Accessories,Power Bank,Rohit,6,2242.69,0.05,12783.33,4349.85,4.5,UPI,Feb,2,34.03
+1081,2025-11-09,South,Chennai,Home Appliances,Air Cooler,Rahul,7,13294.73,0.0,93063.11,27877.3,3.5,Credit Card,Nov,11,29.96
+1082,2025-10-21,South,Chennai,Home Appliances,Microwave,Arjun,3,13783.27,0.0,41349.81,6654.84,3.2,UPI,Oct,10,16.09
+1083,2025-06-29,South,Kochi,Electronics,Laptop,Priya,6,71126.48,0.05,405420.94,133365.9,4.3,Credit Card,Jun,6,32.9
+1084,2025-04-28,West,Ahmedabad,Accessories,Mouse,Rahul,8,1178.95,0.0,9431.6,1886.41,4.1,UPI,Apr,4,20.0
+1085,2025-11-14,North,Delhi,Office,Printer,Arjun,8,17857.54,0.1,128574.29,39784.65,4.2,Credit Card,Nov,11,30.94
+1086,2025-04-24,South,Hyderabad,Electronics,Laptop,Simran,7,60046.33,0.15,357275.66,103754.91,5.0,UPI,Apr,4,29.04
+1087,2025-06-11,South,Hyderabad,Accessories,Webcam,Anjali,5,6869.79,0.05,32631.5,8079.12,3.7,Credit Card,Jun,6,24.76
+1088,2025-02-23,South,Bengaluru,Electronics,Laptop,Anjali,8,70052.47,0.0,560419.76,180252.67,3.8,Debit Card,Feb,2,32.16
+1089,2025-10-29,West,Surat,Accessories,USB Cable,Anjali,7,365.23,0.05,2428.78,872.27,4.8,Cash,Oct,10,35.91
+1090,2025-02-05,East,Bhubaneswar,Accessories,Power Bank,Priya,3,2799.24,0.05,7977.83,2304.59,4.5,Credit Card,Feb,2,28.89
+1091,2025-01-20,East,Bhubaneswar,Office,Printer,Rahul,4,17030.91,0.05,64717.46,9455.78,3.9,Credit Card,Jan,1,14.61
+1092,2025-08-03,West,Mumbai,Home Appliances,Refrigerator,Simran,8,37090.48,0.1,267051.46,75679.18,4.2,UPI,Aug,8,28.34
+1093,2025-08-23,South,Chennai,Home Appliances,Refrigerator,Arjun,5,56104.98,0.0,280524.9,45043.4,4.2,UPI,Aug,8,16.06
+1094,2025-06-14,East,Bhubaneswar,Office,Printer,Neha,5,7252.9,0.05,34451.28,10888.0,3.6,Debit Card,Jun,6,31.6
+1095,2025-09-25,East,Kolkata,Electronics,Laptop,Neha,5,82714.81,0.05,392895.35,100368.95,3.9,Credit Card,Sep,9,25.55
+1096,2025-01-29,South,Kochi,Home Appliances,Air Cooler,Anjali,7,14628.55,0.1,92159.86,14023.63,4.2,Credit Card,Jan,1,15.22
+1097,2025-09-03,North,Chandigarh,Electronics,Smartwatch,Neha,3,10867.56,0.1,29342.41,10787.97,5.0,UPI,Sep,9,36.77
+1098,2025-03-14,North,Delhi,Home Appliances,Refrigerator,Priya,2,55978.11,0.05,106358.41,38477.92,4.0,UPI,Mar,3,36.18
+1099,2025-06-21,West,Pune,Home Appliances,Microwave,Simran,3,11718.95,0.15,29883.32,10374.4,4.1,UPI,Jun,6,34.72
+1100,2025-03-21,West,Surat,Office,Printer,Priya,6,22152.02,0.1,119620.91,17304.55,4.4,Net Banking,Mar,3,14.47
+1101,2025-05-23,East,Kolkata,Accessories,Power Bank,Aman,8,941.33,0.15,6401.04,2154.99,4.6,UPI,May,5,33.67
+1102,2025-01-07,South,Kochi,Electronics,Headphones,Rahul,2,7621.01,0.1,13717.82,5032.08,4.2,Credit Card,Jan,1,36.68
+1103,2025-04-13,North,Lucknow,Home Appliances,Air Cooler,Anjali,2,7446.8,0.15,12659.56,3199.53,,Credit Card,Apr,4,25.27
+1104,2025-01-04,West,Mumbai,Office,Printer,Neha,2,27377.49,0.15,46541.73,13022.31,3.4,Credit Card,Jan,1,27.98
+1105,2025-09-08,West,Mumbai,Home Appliances,Air Cooler,Arjun,7,15585.4,0.0,109097.8,40077.72,5.0,UPI,Sep,9,36.74
+1106,2025-09-23,North,Lucknow,Home Appliances,Refrigerator,Priya,1,57952.23,0.0,57952.23,17089.57,3.7,UPI,Sep,9,29.49
+1107,2025-05-26,North,Delhi,Electronics,Laptop,Rohit,1,89447.51,0.0,89447.51,25582.77,3.7,Credit Card,May,5,28.6
+1108,2025-11-15,West,Ahmedabad,Accessories,USB Cable,Simran,4,325.39,0.0,1301.56,369.15,4.5,Cash,Nov,11,28.36
+1109,2025-08-31,South,Chennai,Electronics,Laptop,Arjun,1,54921.88,0.2,43937.5,7983.91,4.4,UPI,Aug,8,18.17
+1110,2025-04-09,East,Kolkata,Electronics,Smartphone,Simran,2,34155.66,0.1,61480.19,21091.7,4.8,Cash,Apr,4,34.31
+1111,2025-09-26,North,Lucknow,Electronics,Smartwatch,Neha,2,11491.34,0.05,21833.55,6247.0,4.0,UPI,Sep,9,28.61
+1112,2025-11-28,North,Lucknow,Office,Printer,Aman,2,23909.89,0.05,45428.79,13199.55,3.1,UPI,Nov,11,29.06
+1113,2025-06-25,South,Chennai,Accessories,Webcam,Rahul,5,6624.44,0.2,26497.76,9677.93,4.1,Net Banking,Jun,6,36.52
+1114,2025-02-25,East,Ranchi,Home Appliances,Refrigerator,Rahul,8,58025.95,0.15,394576.46,87584.75,4.7,Cash,Feb,2,22.2
+1115,2025-10-31,East,Patna,Electronics,Laptop,Anjali,7,75606.33,0.1,476319.88,159370.36,4.7,UPI,Oct,10,33.46
+1116,2025-12-29,North,Lucknow,Electronics,Smartwatch,Simran,5,11120.82,0.1,50043.69,18939.9,4.0,UPI,Dec,12,37.85
+1117,2025-06-04,West,Mumbai,Electronics,Smartphone,Rohit,8,39262.25,0.15,266983.3,93223.17,4.8,Credit Card,Jun,6,34.92
+1118,2025-08-10,West,Pune,Accessories,Webcam,Neha,4,7281.41,0.05,27669.36,5811.64,4.0,UPI,Aug,8,21.0
+1119,2025-07-12,North,Chandigarh,Electronics,Smartphone,Rahul,7,54576.38,0.2,305627.73,61151.08,4.3,UPI,Jul,7,20.01
+1120,2025-02-02,South,Hyderabad,Accessories,Power Bank,Rahul,2,2986.55,0.0,5973.1,1598.11,3.8,Net Banking,Feb,2,26.76
+1121,2025-02-08,East,Kolkata,Office,Office Chair,Anjali,7,21798.94,0.1,137333.32,30613.97,4.0,Net Banking,Feb,2,22.29
+1122,2025-12-23,East,Bhubaneswar,Office,Printer,Rahul,1,29631.49,0.05,28149.92,5802.78,3.5,Debit Card,Dec,12,20.61
+1123,2025-11-16,West,Surat,Home Appliances,Microwave,Simran,3,14072.99,0.2,33775.18,11330.69,4.3,Debit Card,Nov,11,33.55
+1124,2025-02-19,West,Ahmedabad,Office,Office Chair,Simran,4,5650.52,0.2,18081.66,6066.21,4.4,Credit Card,Feb,2,33.55
+1125,2025-07-25,East,Bhubaneswar,Office,Office Chair,Rahul,8,16168.25,0.1,116411.4,42442.42,3.2,Debit Card,Jul,7,36.46
+1126,2025-03-05,South,Kochi,Home Appliances,Washing Machine,Arjun,6,36914.76,0.2,177190.85,36633.67,4.4,Debit Card,Mar,3,20.67
+1127,2025-10-16,West,Mumbai,Electronics,Smartphone,Priya,1,44213.95,0.05,42003.25,6014.91,4.1,Debit Card,Oct,10,14.32
+1128,2025-06-10,East,Ranchi,Accessories,Mouse,Neha,1,1746.05,0.15,1484.14,534.58,3.5,Cash,Jun,6,36.02
+1129,2025-04-13,North,Lucknow,Electronics,Smartphone,Rohit,2,46425.23,0.0,92850.46,20344.23,4.2,Debit Card,Apr,4,21.91
+1130,2025-02-10,East,Ranchi,Accessories,Webcam,Anjali,6,7512.96,0.1,40569.98,10700.1,4.6,Debit Card,Feb,2,26.37
+1131,2025-11-10,West,Ahmedabad,Office,Printer,Neha,6,10771.99,0.0,64631.94,23623.98,3.7,Cash,Nov,11,36.55
+1132,2025-05-27,West,Surat,Office,Printer,Rahul,7,25163.07,0.0,176141.49,60099.23,3.8,UPI,May,5,34.12
+1133,2025-05-30,South,Kochi,Accessories,Power Bank,Aman,3,1060.88,0.1,2864.38,1038.83,4.7,Debit Card,May,5,36.27
+1134,2025-01-24,South,Kochi,Office,Monitor,Neha,8,34666.54,0.1,249599.09,64057.36,4.0,Credit Card,Jan,1,25.66
+1135,2025-04-27,South,Kochi,Accessories,USB Cable,Rahul,7,982.6,0.05,6534.29,1554.09,4.9,Debit Card,Apr,4,23.78
+1136,2025-10-09,East,Ranchi,Office,Monitor,Arjun,6,14413.67,0.1,77833.82,21861.38,4.9,UPI,Oct,10,28.09
+1137,2025-11-14,North,Delhi,Home Appliances,Air Cooler,Aman,4,12952.98,0.1,46630.73,15889.62,4.3,UPI,Nov,11,34.08
+1138,2025-09-18,South,Kochi,Home Appliances,Air Cooler,Anjali,7,17637.85,0.05,117291.7,19694.41,4.1,Credit Card,Sep,9,16.79
+1139,2025-04-03,South,Chennai,Electronics,Laptop,Rohit,3,56192.14,0.15,143289.96,45765.86,3.4,Credit Card,Apr,4,31.94
+1140,2025-07-23,South,Bengaluru,Office,Office Chair,Simran,7,16707.09,0.1,105254.67,26358.15,3.3,UPI,Jul,7,25.04
+1141,2025-05-10,North,Delhi,Accessories,Mouse,Neha,3,2064.01,0.05,5882.43,916.89,4.1,UPI,May,5,15.59
+1142,2025-10-03,West,Surat,Office,Monitor,Rahul,2,33698.92,0.2,53918.27,12982.07,3.0,UPI,Oct,10,24.08
+1143,2025-06-27,South,Chennai,Electronics,Smartwatch,Aman,4,4557.08,0.1,16405.49,5439.33,4.3,Credit Card,Jun,6,33.16
+1144,2025-03-27,North,Delhi,Accessories,USB Cable,Anjali,6,543.01,0.1,2932.25,679.45,3.7,Cash,Mar,3,23.17
+1145,2025-03-17,North,Delhi,Office,Printer,Neha,7,20814.02,0.1,131128.33,37433.54,3.7,Debit Card,Mar,3,28.55
+1146,2025-07-11,North,Delhi,Accessories,Mouse,Neha,1,2663.96,0.0,2663.96,827.73,4.3,UPI,Jul,7,31.07
+1147,2025-04-12,South,Chennai,Home Appliances,Washing Machine,Aman,1,50966.84,0.05,48418.5,8302.02,3.3,Debit Card,Apr,4,17.15
+1148,2025-05-23,East,Bhubaneswar,Home Appliances,Refrigerator,Priya,5,42118.89,0.05,200064.73,64618.79,3.6,Credit Card,May,5,32.3
+1149,2025-04-12,North,Lucknow,Electronics,Smartphone,Rahul,6,38638.08,0.1,208645.63,52126.51,3.2,Credit Card,Apr,4,24.98
+1150,2025-12-09,West,Pune,Office,Keyboard,Rohit,7,778.4,0.05,5176.36,853.0,4.2,UPI,Dec,12,16.48
+1151,2025-10-08,East,Patna,Electronics,Laptop,Rohit,3,66563.25,0.0,199689.75,52596.44,3.6,UPI,Oct,10,26.34
+1152,2025-06-05,East,Ranchi,Electronics,Smartphone,Rohit,1,42794.48,0.2,34235.58,6245.88,3.6,Credit Card,Jun,6,18.24
+1153,2025-12-17,West,Ahmedabad,Home Appliances,Microwave,Arjun,1,11429.17,0.1,10286.25,3275.4,4.1,Cash,Dec,12,31.84
+1154,2025-06-21,North,Jaipur,Electronics,Laptop,Rohit,6,72072.53,0.1,389191.66,92452.77,4.4,Debit Card,Jun,6,23.76
+1155,2025-01-10,North,Delhi,Accessories,Webcam,Neha,1,7274.59,0.05,6910.86,1331.54,4.5,Credit Card,Jan,1,19.27
+1156,2025-12-11,North,Chandigarh,Electronics,Headphones,Aman,7,5188.94,0.05,34506.45,5913.64,3.8,Credit Card,Dec,12,17.14
+1157,2025-05-30,North,Lucknow,Electronics,Headphones,Neha,2,4917.54,0.05,9343.33,2133.23,4.5,Debit Card,May,5,22.83
+1158,2025-05-05,East,Kolkata,Electronics,Smartwatch,Aman,3,4490.11,0.1,12123.3,3625.66,3.2,Net Banking,May,5,29.91
+1159,2025-02-05,North,Delhi,Home Appliances,Refrigerator,Priya,3,39551.72,0.05,112722.4,26138.36,4.8,Debit Card,Feb,2,23.19
+1160,2025-01-27,East,Ranchi,Accessories,USB Cable,Rohit,4,864.14,0.05,3283.73,985.38,4.0,Debit Card,Jan,1,30.01
+1161,2025-06-21,East,Kolkata,Accessories,Power Bank,Rohit,8,2288.66,0.1,16478.35,5910.72,4.2,Debit Card,Jun,6,35.87
+1162,2025-07-27,South,Chennai,Home Appliances,Air Cooler,Aman,8,6014.84,0.1,43306.85,8188.98,4.3,Net Banking,Jul,7,18.91
+1163,2025-10-06,South,Kochi,Electronics,Smartwatch,Anjali,4,16868.52,0.05,64100.38,14026.83,4.0,Debit Card,Oct,10,21.88
+1164,2025-06-10,East,Ranchi,Office,Monitor,Aman,4,9703.94,0.05,36874.97,11683.94,3.9,Credit Card,Jun,6,31.69
+1165,2025-09-15,West,Mumbai,Home Appliances,Microwave,Priya,7,12954.72,0.15,77080.58,13134.47,4.3,Credit Card,Sep,9,17.04
+1166,2025-04-11,South,Kochi,Accessories,USB Cable,Simran,5,716.72,0.05,3404.42,576.32,3.8,Cash,Apr,4,16.93
+1167,2025-03-08,West,Surat,Accessories,Power Bank,Neha,2,2089.54,0.0,4179.08,1363.77,4.1,Net Banking,Mar,3,32.63
+1168,2025-10-08,South,Bengaluru,Accessories,USB Cable,Arjun,8,296.16,0.1,2132.35,720.82,4.4,Credit Card,Oct,10,33.8
+1169,2025-01-25,East,Bhubaneswar,Electronics,Smartphone,Simran,7,33762.62,0.2,189070.67,46910.87,4.1,UPI,Jan,1,24.81
+1170,2025-01-20,South,Kochi,Accessories,Webcam,Aman,6,3120.29,0.1,16849.57,4927.63,4.4,Credit Card,Jan,1,29.24
+1171,2025-09-23,North,Jaipur,Accessories,Mouse,Priya,7,2010.69,0.2,11259.86,3632.39,3.8,Debit Card,Sep,9,32.26
+1172,2025-04-07,South,Hyderabad,Electronics,Laptop,Neha,4,72684.87,0.0,290739.48,64726.26,3.9,Cash,Apr,4,22.26
+1173,2025-03-04,West,Ahmedabad,Home Appliances,Refrigerator,Neha,3,40940.63,0.05,116680.8,21164.84,4.6,UPI,Mar,3,18.14
+1174,2025-03-03,South,Chennai,Office,Printer,Neha,2,24486.67,0.05,46524.67,10768.25,4.5,UPI,Mar,3,23.15
+1175,2025-08-30,East,Kolkata,Accessories,Mouse,Neha,1,510.85,0.0,510.85,126.94,4.8,UPI,Aug,8,24.85
+1176,2025-07-15,West,Surat,Office,Office Chair,Aman,5,21213.72,0.05,100765.17,27179.67,4.0,Debit Card,Jul,7,26.97
+1177,2025-04-23,West,Mumbai,Office,Printer,Priya,4,22827.1,0.0,91308.4,28575.12,4.1,Debit Card,Apr,4,31.3
+1178,2025-07-22,South,Kochi,Accessories,Webcam,Anjali,1,3202.24,0.0,3202.24,818.44,4.2,UPI,Jul,7,25.56
+1179,2025-03-28,East,Kolkata,Electronics,Headphones,Rohit,5,6071.0,0.15,25801.75,9152.18,4.1,Credit Card,Mar,3,35.47
+1180,2025-08-16,South,Hyderabad,Accessories,Power Bank,Anjali,3,1392.63,0.05,3969.0,984.68,3.8,Cash,Aug,8,24.81
+1181,2025-11-16,South,Hyderabad,Electronics,Smartwatch,Simran,8,16432.96,0.1,118317.31,27222.53,3.4,UPI,Nov,11,23.01
+1182,2025-11-20,West,Mumbai,Accessories,Power Bank,Neha,2,934.24,0.05,1775.06,621.17,3.8,Credit Card,Nov,11,34.99
+1183,2025-09-26,East,Patna,Home Appliances,Air Cooler,Simran,3,13877.74,0.0,41633.22,14713.43,3.6,Credit Card,Sep,9,35.34
+1184,2025-05-04,South,Chennai,Accessories,USB Cable,Rahul,4,1124.73,0.05,4273.97,714.34,4.2,Debit Card,May,5,16.71
+1185,2025-05-02,West,Ahmedabad,Accessories,Webcam,Anjali,2,8391.95,0.1,15105.51,4938.67,3.4,UPI,May,5,32.69
+1186,2025-03-27,West,Mumbai,Accessories,Mouse,Rohit,2,2292.66,0.0,4585.32,943.5,4.2,Cash,Mar,3,20.58
+1187,2025-03-29,South,Chennai,Home Appliances,Refrigerator,Anjali,3,58454.07,0.05,166594.1,40714.72,4.5,Debit Card,Mar,3,24.44
+1188,2025-08-17,North,Jaipur,Home Appliances,Air Cooler,Anjali,5,8960.15,0.15,38080.64,11930.8,4.3,UPI,Aug,8,31.33
+1189,2025-12-28,East,Kolkata,Home Appliances,Air Cooler,Neha,3,15781.42,0.05,44977.05,13255.08,4.3,UPI,Dec,12,29.47
+1190,2025-11-10,North,Delhi,Electronics,Laptop,Simran,1,88113.31,0.1,79301.98,15741.16,4.9,Cash,Nov,11,19.85
+1191,2025-11-08,South,Chennai,Home Appliances,Refrigerator,Aman,2,53951.43,0.15,91717.43,21798.42,3.3,Debit Card,Nov,11,23.77
+1192,2025-07-21,East,Ranchi,Electronics,Laptop,Aman,7,49184.58,0.15,292648.25,75378.48,3.1,Debit Card,Jul,7,25.76
+1193,2025-12-02,North,Chandigarh,Home Appliances,Washing Machine,Simran,6,40490.71,0.15,206502.62,65098.51,4.1,UPI,Dec,12,31.52
+1194,2025-06-01,South,Chennai,Accessories,Mouse,Arjun,8,2450.4,0.1,17642.88,5122.95,4.8,UPI,Jun,6,29.04
+1195,2025-07-02,North,Lucknow,Electronics,Headphones,Anjali,7,6649.3,0.2,37236.08,5810.79,3.5,Debit Card,Jul,7,15.61
+1196,2025-02-16,North,Jaipur,Accessories,Webcam,Neha,1,4378.75,0.2,3503.0,1160.53,5.0,Credit Card,Feb,2,33.13
+1197,2025-02-19,North,Lucknow,Electronics,Smartphone,Aman,6,37218.6,0.1,200980.44,61963.45,4.7,Cash,Feb,2,30.83
+1198,2025-02-18,South,Kochi,Home Appliances,Washing Machine,Arjun,6,45984.48,0.1,248316.19,64773.11,4.0,Credit Card,Feb,2,26.08
+1199,2025-04-10,West,Pune,Electronics,Smartwatch,Neha,7,4597.99,0.15,27358.04,7296.54,3.6,Debit Card,Apr,4,26.67
+1200,2025-12-02,South,Hyderabad,Home Appliances,Refrigerator,Neha,1,37066.26,0.1,33359.63,12407.54,3.6,UPI,Dec,12,37.19
+1201,2025-12-29,North,Chandigarh,Electronics,Headphones,Aman,7,3561.93,0.05,23686.83,4837.14,3.5,Net Banking,Dec,12,20.42
+1202,2025-06-03,South,Kochi,Office,Printer,Arjun,2,29569.83,0.0,59139.66,12180.56,4.2,UPI,Jun,6,20.6
+1203,2025-12-11,West,Surat,Electronics,Laptop,Aman,5,45991.58,0.05,218460.0,69856.52,4.2,Credit Card,Dec,12,31.98
+1204,2025-03-02,West,Pune,Home Appliances,Microwave,Neha,1,17617.53,0.1,15855.78,5164.62,4.7,Cash,Mar,3,32.57
+1205,2025-12-07,North,Jaipur,Accessories,USB Cable,Priya,8,252.44,0.05,1918.54,429.3,3.7,Credit Card,Dec,12,22.38
+1206,2025-02-28,South,Kochi,Office,Printer,Priya,7,11631.37,0.15,69206.65,17248.83,4.1,Debit Card,Feb,2,24.92
+1207,2025-08-02,North,Chandigarh,Accessories,USB Cable,Priya,6,319.7,0.05,1822.29,495.12,4.6,Credit Card,Aug,8,27.17
+1208,2025-08-15,North,Chandigarh,Home Appliances,Microwave,Anjali,3,12706.3,0.05,36212.95,12060.86,4.1,UPI,Aug,8,33.31
+1209,2025-10-24,East,Kolkata,Electronics,Laptop,Anjali,8,62818.67,0.15,427166.96,108993.48,5.0,UPI,Oct,10,25.52
+1210,2025-12-31,West,Pune,Electronics,Smartphone,Anjali,1,18050.6,0.0,18050.6,5283.66,3.1,Debit Card,Dec,12,29.27
+1211,2025-04-17,South,Chennai,Office,Monitor,Aman,1,31135.6,0.15,26465.26,6847.9,4.1,Net Banking,Apr,4,25.88
+1212,2025-06-07,East,Ranchi,Accessories,USB Cable,Priya,7,598.86,0.0,4192.02,901.93,4.3,UPI,Jun,6,21.52
+1213,2025-10-08,West,Pune,Electronics,Laptop,Rahul,4,88805.58,0.15,301938.97,55383.08,5.0,UPI,Oct,10,18.34
+1214,2025-12-30,South,Bengaluru,Electronics,Smartphone,Neha,4,47614.72,0.1,171412.99,55085.01,4.3,UPI,Dec,12,32.14
+1215,2025-07-09,East,Patna,Electronics,Laptop,Rahul,2,78285.21,0.1,140913.38,31525.79,3.3,Cash,Jul,7,22.37
+1216,2025-12-16,West,Ahmedabad,Electronics,Laptop,Simran,2,75427.99,0.05,143313.18,54327.72,4.8,Debit Card,Dec,12,37.91
+1217,2025-07-20,East,Kolkata,Accessories,Power Bank,Aman,3,1046.65,0.1,2825.96,726.17,3.5,UPI,Jul,7,25.7
+1218,2025-10-29,West,Surat,Accessories,Power Bank,Rahul,4,3383.67,0.1,12181.21,3867.91,3.7,Net Banking,Oct,10,31.75
+1219,2025-08-07,East,Patna,Home Appliances,Washing Machine,Arjun,4,39493.61,0.05,150075.72,52387.88,4.8,Credit Card,Aug,8,34.91
+1220,2025-10-08,South,Chennai,Accessories,Power Bank,Arjun,1,1207.85,0.05,1147.46,185.22,3.9,Debit Card,Oct,10,16.14
+1221,2025-10-11,North,Lucknow,Office,Printer,Priya,7,14009.28,0.1,88258.46,20085.74,3.3,UPI,Oct,10,22.76
+1222,2025-10-13,North,Delhi,Home Appliances,Refrigerator,Priya,5,62104.07,0.05,294994.33,90863.98,4.0,Debit Card,Oct,10,30.8
+1223,2025-03-09,West,Pune,Office,Monitor,Rahul,8,17190.96,0.05,130651.3,47171.31,4.5,UPI,Mar,3,36.1
+1224,2025-09-24,West,Pune,Home Appliances,Refrigerator,Arjun,4,27863.84,0.05,105882.59,27824.9,3.7,Debit Card,Sep,9,26.28
+1225,2025-11-20,West,Pune,Accessories,Mouse,Neha,7,465.37,0.05,3094.71,940.58,4.9,Credit Card,Nov,11,30.39
+1226,2025-11-04,South,Kochi,Accessories,USB Cable,Priya,5,771.28,0.1,3470.76,755.44,3.9,UPI,Nov,11,21.77
+1227,2025-03-17,South,Chennai,Electronics,Smartwatch,Aman,7,11810.09,0.2,66136.5,20862.75,4.6,UPI,Mar,3,31.54
+1228,2025-09-25,East,Patna,Electronics,Smartwatch,Rahul,1,9779.45,0.05,9290.48,2455.57,4.0,UPI,Sep,9,26.43
+1229,2025-08-25,South,Bengaluru,Home Appliances,Washing Machine,Arjun,1,54457.17,0.05,51734.31,19203.1,3.9,Cash,Aug,8,37.12
+1230,2025-07-11,South,Hyderabad,Electronics,Laptop,Rahul,5,62865.68,0.05,298611.98,54834.24,3.7,Credit Card,Jul,7,18.36
+1231,2025-07-02,West,Mumbai,Office,Monitor,Aman,5,34806.05,0.15,147925.71,50346.67,4.9,Net Banking,Jul,7,34.04
+1232,2025-04-19,East,Ranchi,Electronics,Smartphone,Simran,2,53067.6,0.1,95521.68,16516.53,3.7,UPI,Apr,4,17.29
+1233,2025-08-03,North,Chandigarh,Office,Monitor,Arjun,1,25962.89,0.05,24664.75,7187.98,4.0,Debit Card,Aug,8,29.14
+1234,2025-11-28,North,Lucknow,Office,Monitor,Simran,1,26051.46,0.1,23446.31,3912.5,3.6,Credit Card,Nov,11,16.69
+1235,2025-07-29,North,Delhi,Office,Office Chair,Arjun,6,8436.97,0.0,50621.82,8272.17,4.1,UPI,Jul,7,16.34
+1236,2025-09-25,South,Bengaluru,Electronics,Headphones,Anjali,5,1497.43,0.15,6364.08,2088.36,3.7,Credit Card,Sep,9,32.81
+1237,2025-10-21,West,Pune,Accessories,Webcam,Rahul,7,6547.25,0.1,41247.68,7143.35,3.3,Credit Card,Oct,10,17.32
+1238,2025-06-05,East,Kolkata,Home Appliances,Air Cooler,Arjun,8,16675.82,0.05,126736.23,29877.08,4.4,Debit Card,Jun,6,23.57
+1239,2025-06-16,South,Kochi,Home Appliances,Air Cooler,Rahul,1,6537.34,0.05,6210.47,2129.75,4.1,Debit Card,Jun,6,34.29
+1240,2025-05-06,East,Kolkata,Office,Printer,Priya,8,19214.96,0.05,146033.7,20864.03,4.0,Credit Card,May,5,14.29
+1241,2025-04-23,North,Delhi,Electronics,Smartwatch,Aman,3,10334.55,0.0,31003.65,11042.49,3.1,UPI,Apr,4,35.62
+1242,2025-09-02,South,Bengaluru,Accessories,Mouse,Arjun,5,2885.39,0.05,13705.6,3747.24,3.3,Net Banking,Sep,9,27.34
+1243,2025-10-12,South,Hyderabad,Electronics,Laptop,Aman,8,62348.04,0.1,448905.89,64989.83,5.0,UPI,Oct,10,14.48
+1244,2025-12-09,South,Chennai,Accessories,Mouse,Rahul,1,906.02,0.1,815.42,177.29,3.1,UPI,Dec,12,21.74
+1245,2025-12-25,East,Kolkata,Home Appliances,Air Cooler,Neha,5,17996.57,0.1,80984.56,21271.77,4.3,Credit Card,Dec,12,26.27
+1246,2025-10-02,North,Delhi,Electronics,Laptop,Neha,4,66399.57,0.15,225758.54,78616.04,4.6,Credit Card,Oct,10,34.82
+1247,2025-09-24,South,Hyderabad,Accessories,Mouse,Arjun,7,2339.24,0.0,16374.68,3101.19,4.4,Net Banking,Sep,9,18.94
+1248,2025-05-27,South,Kochi,Home Appliances,Air Cooler,Anjali,7,11903.17,0.05,79156.08,24650.15,3.9,UPI,May,5,31.14
+1249,2025-07-22,West,Ahmedabad,Home Appliances,Microwave,Anjali,3,20416.79,0.05,58187.85,10555.01,4.3,Net Banking,Jul,7,18.14
+1250,2025-11-25,North,Delhi,Home Appliances,Refrigerator,Aman,8,38429.57,0.0,307436.56,51639.64,4.9,Credit Card,Nov,11,16.8
+1251,2025-07-08,West,Surat,Office,Monitor,Arjun,3,26568.5,0.15,67749.68,17172.22,4.9,Cash,Jul,7,25.35
+1252,2025-06-01,West,Pune,Accessories,Power Bank,Rohit,2,3969.75,0.1,7145.55,1294.54,4.8,UPI,Jun,6,18.12
+1253,2025-03-08,West,Mumbai,Office,Keyboard,Rohit,8,1314.26,0.15,8936.97,1633.12,4.2,Debit Card,Mar,3,18.27
+1254,2025-04-14,South,Chennai,Electronics,Smartwatch,Priya,7,13154.8,0.0,92083.6,27282.81,4.2,UPI,Apr,4,29.63
+1255,2025-06-22,East,Kolkata,Accessories,Power Bank,Neha,2,3580.62,0.0,7161.24,1860.85,4.5,UPI,Jun,6,25.99
+1256,2025-01-13,East,Patna,Electronics,Headphones,Aman,7,3928.88,0.15,23376.84,6610.39,4.6,Net Banking,Jan,1,28.28
+1257,2025-08-19,South,Bengaluru,Home Appliances,Washing Machine,Anjali,5,59201.28,0.05,281206.08,78774.5,3.7,Debit Card,Aug,8,28.01
+1258,2025-03-15,East,Ranchi,Home Appliances,Air Cooler,Rohit,6,14191.41,0.05,80891.04,26183.07,4.4,UPI,Mar,3,32.37
+1259,2025-01-22,East,Ranchi,Electronics,Headphones,Priya,4,6100.45,0.1,21961.62,6847.07,4.3,UPI,Jan,1,31.18
+1260,2025-02-18,South,Hyderabad,Electronics,Laptop,Anjali,8,47108.34,0.1,339180.05,55973.39,3.6,Credit Card,Feb,2,16.5
+1261,2025-11-21,West,Surat,Electronics,Headphones,Aman,3,6821.66,0.05,19441.73,3455.75,4.7,Net Banking,Nov,11,17.77
+1262,2025-03-24,West,Surat,Accessories,Power Bank,Arjun,2,1085.73,0.0,2171.46,530.9,3.7,Net Banking,Mar,3,24.45
+1263,2025-04-30,East,Patna,Electronics,Laptop,Aman,5,84398.01,0.2,337592.04,66624.1,4.1,UPI,Apr,4,19.74
+1264,2025-12-06,West,Surat,Accessories,Mouse,Anjali,8,1336.13,0.05,10154.59,1748.65,4.2,Credit Card,Dec,12,17.22
+1265,2025-05-26,East,Patna,Home Appliances,Air Cooler,Rahul,5,16307.48,0.05,77460.53,14150.24,3.9,Debit Card,May,5,18.27
+1266,2025-11-06,West,Mumbai,Office,Keyboard,Rahul,2,3313.33,0.05,6295.33,985.89,4.4,UPI,Nov,11,15.66
+1267,2025-01-28,West,Surat,Home Appliances,Air Cooler,Neha,1,11617.85,0.15,9875.17,3071.39,3.8,UPI,Jan,1,31.1
+1268,2025-02-22,North,Delhi,Office,Printer,Rahul,8,15719.16,0.15,106890.29,22420.03,4.0,Net Banking,Feb,2,20.97
+1269,2025-04-21,South,Kochi,Home Appliances,Air Cooler,Rohit,1,14698.28,0.2,11758.62,3003.53,3.5,Debit Card,Apr,4,25.54
+1270,2025-04-14,North,Chandigarh,Electronics,Laptop,Anjali,7,48437.32,0.15,288202.05,101202.23,4.7,UPI,Apr,4,35.12
+1271,2025-08-12,South,Bengaluru,Office,Keyboard,Rahul,6,2196.81,0.1,11862.77,2890.46,4.4,Cash,Aug,8,24.37
+1272,2025-06-09,West,Mumbai,Office,Office Chair,Aman,6,14159.92,0.0,84959.52,13944.47,5.0,Debit Card,Jun,6,16.41
+1273,2025-04-08,East,Kolkata,Office,Keyboard,Arjun,4,3588.06,0.2,11481.79,1765.28,4.4,UPI,Apr,4,15.37
+1274,2025-01-17,North,Chandigarh,Office,Printer,Anjali,2,21315.51,0.05,40499.47,12704.81,4.1,Net Banking,Jan,1,31.37
+1275,2025-12-26,West,Ahmedabad,Office,Keyboard,Neha,7,4182.4,0.15,24885.28,7721.38,4.6,Debit Card,Dec,12,31.03
+1276,2025-10-09,North,Delhi,Home Appliances,Refrigerator,Anjali,6,45145.3,0.05,257328.21,79138.72,4.1,Debit Card,Oct,10,30.75
+1277,2025-03-02,West,Pune,Electronics,Smartphone,Aman,6,51932.39,0.05,296014.62,73654.8,3.8,UPI,Mar,3,24.88
+1278,2025-01-08,North,Lucknow,Office,Printer,Arjun,5,29567.43,0.1,133053.44,38047.16,4.1,Debit Card,Jan,1,28.6
+1279,2025-09-29,East,Ranchi,Accessories,Webcam,Simran,6,8647.65,0.1,46697.31,14836.2,5.0,UPI,Sep,9,31.77
+1280,2025-06-03,North,Chandigarh,Office,Keyboard,Rohit,1,2226.68,0.2,1781.34,453.97,3.4,Net Banking,Jun,6,25.48
+1281,2025-01-08,North,Chandigarh,Office,Office Chair,Priya,1,9946.81,0.05,9449.47,1818.8,4.3,Cash,Jan,1,19.25
+1282,2025-04-11,South,Kochi,Electronics,Headphones,Rahul,2,1513.19,0.05,2875.06,507.36,4.7,Debit Card,Apr,4,17.65
+1283,2025-10-05,South,Bengaluru,Home Appliances,Air Cooler,Rahul,2,13949.21,0.15,23713.66,8135.83,5.0,Credit Card,Oct,10,34.31
+1284,2025-04-27,North,Lucknow,Accessories,Power Bank,Rahul,1,1681.75,0.15,1429.49,457.09,3.3,Credit Card,Apr,4,31.98
+1285,2025-03-23,East,Bhubaneswar,Accessories,USB Cable,Simran,4,1114.15,0.0,4456.6,795.25,3.7,Net Banking,Mar,3,17.84
+1286,2025-12-20,East,Kolkata,Accessories,Mouse,Rahul,8,2269.82,0.1,16342.7,4183.61,4.5,Debit Card,Dec,12,25.6
+1287,2025-04-19,South,Hyderabad,Accessories,USB Cable,Anjali,5,1087.19,0.1,4892.36,892.57,4.2,UPI,Apr,4,18.24
+1288,2025-02-10,South,Kochi,Accessories,Webcam,Rahul,3,6270.32,0.0,18810.96,2900.87,4.6,Credit Card,Feb,2,15.42
+1289,2025-10-07,West,Ahmedabad,Electronics,Smartphone,Rohit,8,45277.97,0.1,326001.38,112019.68,4.2,UPI,Oct,10,34.36
+1290,2025-12-31,North,Jaipur,Home Appliances,Refrigerator,Anjali,1,25000.52,0.0,25000.52,7327.09,4.7,Debit Card,Dec,12,29.31
+1291,2025-04-13,South,Bengaluru,Home Appliances,Air Cooler,Aman,7,6017.69,0.05,40017.64,12228.58,4.5,Credit Card,Apr,4,30.56
+1292,2025-12-09,East,Bhubaneswar,Electronics,Laptop,Simran,3,56376.61,0.05,160673.34,46751.79,4.8,Net Banking,Dec,12,29.1
+1293,2025-08-16,West,Surat,Office,Monitor,Anjali,1,23947.22,0.05,22749.86,6381.96,4.2,UPI,Aug,8,28.05
+1294,2025-01-10,South,Bengaluru,Office,Office Chair,Arjun,3,17643.19,0.1,47636.61,16929.87,3.1,Credit Card,Jan,1,35.54
+1295,2025-02-20,South,Bengaluru,Home Appliances,Washing Machine,Arjun,8,48493.96,0.0,387951.68,72607.35,3.9,UPI,Feb,2,18.72
+1296,2025-03-14,South,Chennai,Office,Printer,Anjali,7,26700.36,0.1,168212.27,36829.53,4.6,Credit Card,Mar,3,21.89
+1297,2025-03-06,South,Chennai,Electronics,Smartwatch,Rahul,4,8502.18,0.05,32308.28,12081.8,3.3,Debit Card,Mar,3,37.4
+1298,2025-06-17,North,Delhi,Electronics,Smartwatch,Anjali,5,15870.93,0.2,63483.72,13238.98,3.9,Net Banking,Jun,6,20.85
+1299,2025-02-12,West,Surat,Office,Office Chair,Neha,8,10800.91,0.15,73446.19,19069.3,4.0,Net Banking,Feb,2,25.96
+1300,2025-09-29,West,Ahmedabad,Electronics,Smartwatch,Rahul,1,5023.63,0.1,4521.27,1405.97,3.8,UPI,Sep,9,31.1
+1301,2025-05-20,East,Kolkata,Home Appliances,Air Cooler,Rahul,6,10854.33,0.05,61869.68,18226.49,4.0,Debit Card,May,5,29.46
+1302,2025-02-16,South,Bengaluru,Office,Monitor,Anjali,7,27804.14,0.05,184897.53,51697.33,3.8,Debit Card,Feb,2,27.96
+1303,2025-01-29,South,Hyderabad,Home Appliances,Refrigerator,Arjun,6,25516.63,0.1,137789.8,46428.61,4.9,Debit Card,Jan,1,33.7
+1304,2025-08-07,South,Hyderabad,Electronics,Smartphone,Simran,3,34221.97,0.05,97532.61,30333.54,3.8,Debit Card,Aug,8,31.1
+1305,2025-06-03,East,Patna,Electronics,Headphones,Aman,3,7669.68,0.05,21858.59,4656.07,3.6,Credit Card,Jun,6,21.3
+1306,2025-10-17,East,Bhubaneswar,Electronics,Smartphone,Priya,8,31379.52,0.1,225932.54,68887.33,4.0,UPI,Oct,10,30.49
+1307,2025-09-15,West,Mumbai,Electronics,Laptop,Arjun,7,51967.29,0.05,345582.48,53436.14,3.3,UPI,Sep,9,15.46
+1308,2025-10-28,East,Kolkata,Home Appliances,Microwave,Simran,4,21363.72,0.1,76909.39,17832.23,4.9,Debit Card,Oct,10,23.19
+1309,2025-06-25,East,Bhubaneswar,Electronics,Smartphone,Arjun,4,26062.92,0.1,93826.51,15059.94,3.2,Credit Card,Jun,6,16.05
+1310,2025-09-05,North,Lucknow,Office,Monitor,Anjali,5,26923.43,0.0,134617.15,44716.47,3.9,Cash,Sep,9,33.22
+1311,2025-02-16,North,Delhi,Electronics,Laptop,Neha,2,48471.53,0.0,96943.06,26160.5,4.5,Debit Card,Feb,2,26.99
+1312,2025-04-04,West,Pune,Accessories,Power Bank,Simran,3,3433.55,0.05,9785.62,1870.77,4.9,Credit Card,Apr,4,19.12
+1313,2025-11-17,North,Lucknow,Home Appliances,Microwave,Simran,1,18561.14,0.15,15776.97,3782.25,3.2,Credit Card,Nov,11,23.97
+1314,2025-02-06,East,Ranchi,Office,Monitor,Neha,3,25016.67,0.1,67545.01,12153.08,4.3,Credit Card,Feb,2,17.99
+1315,2025-09-09,North,Lucknow,Electronics,Smartphone,Simran,8,33503.45,0.05,254626.22,95418.83,4.1,UPI,Sep,9,37.47
+1316,2025-03-29,West,Ahmedabad,Electronics,Headphones,Aman,2,3985.76,0.05,7572.94,1198.29,3.0,UPI,Mar,3,15.82
+1317,2025-05-13,West,Surat,Office,Keyboard,Anjali,7,3798.43,0.1,23930.11,8459.21,3.5,UPI,May,5,35.35
+1318,2025-08-22,East,Kolkata,Office,Monitor,Aman,1,30371.0,0.15,25815.35,8471.19,3.5,Cash,Aug,8,32.81
+1319,2025-02-05,East,Kolkata,Home Appliances,Microwave,Simran,1,10476.75,0.0,10476.75,2993.67,4.2,UPI,Feb,2,28.57
+1320,2025-09-18,East,Kolkata,Electronics,Smartwatch,Rohit,1,14099.52,0.0,14099.52,4356.38,5.0,Credit Card,Sep,9,30.9
+1321,2025-05-21,West,Surat,Electronics,Headphones,,7,4121.34,0.0,28849.38,5986.32,4.2,UPI,May,5,20.75
+1322,2025-07-28,South,Kochi,Accessories,USB Cable,Priya,7,277.57,0.0,1942.99,634.65,5.0,Credit Card,Jul,7,32.66
+1323,2025-01-11,North,Lucknow,Electronics,Headphones,Arjun,7,2792.58,0.1,17593.25,4270.6,4.1,Debit Card,Jan,1,24.27
+1324,2025-01-19,East,Ranchi,Office,Printer,Anjali,2,11684.34,0.05,22200.25,3797.88,4.2,Debit Card,Jan,1,17.11
+1325,2025-08-27,North,Delhi,Home Appliances,Refrigerator,Neha,8,40174.3,0.2,257115.52,66091.97,4.3,Debit Card,Aug,8,25.71
+1326,2025-11-01,West,Mumbai,Electronics,Laptop,Anjali,3,83578.9,0.05,238199.86,58463.11,3.9,Debit Card,Nov,11,24.54
+1327,2025-10-09,North,Delhi,Office,Printer,Rohit,1,19320.1,0.05,18354.09,3123.85,3.9,UPI,Oct,10,17.02
+1328,2025-07-25,South,Hyderabad,Accessories,Mouse,Rahul,3,1659.3,0.0,4977.9,1428.27,3.9,Cash,Jul,7,28.69
+1329,2025-02-17,North,Chandigarh,Accessories,Webcam,Aman,8,2862.92,0.2,18322.69,6669.91,3.8,Credit Card,Feb,2,36.4
+1330,2025-12-01,North,Delhi,Home Appliances,Refrigerator,Simran,3,45087.41,0.05,128499.12,37340.82,4.2,UPI,Dec,12,29.06
+1331,2025-05-12,South,Kochi,Electronics,Headphones,Neha,3,6019.61,0.05,17155.89,3096.15,3.9,Debit Card,May,5,18.05
+1332,2025-11-13,North,Chandigarh,Electronics,Smartwatch,Neha,2,9104.1,0.15,15476.97,3088.9,4.7,Cash,Nov,11,19.96
+1333,2025-07-28,North,Lucknow,Office,Printer,Rahul,4,15892.26,0.05,60390.59,10043.06,4.3,Debit Card,Jul,7,16.63
+1334,2025-10-04,East,Ranchi,Accessories,Mouse,Anjali,2,2044.22,0.05,3884.02,1089.11,4.2,Debit Card,Oct,10,28.04
+1335,2025-01-08,East,Kolkata,Electronics,Headphones,Neha,6,7058.29,0.15,35997.28,9298.3,3.6,Cash,Jan,1,25.83
+1336,2025-11-14,West,Surat,Home Appliances,Refrigerator,Anjali,6,36882.79,0.1,199167.07,64926.46,4.9,Credit Card,Nov,11,32.6
+1337,2025-06-05,South,Chennai,Electronics,Smartwatch,Priya,2,15268.39,0.1,27483.1,5068.28,4.5,UPI,Jun,6,18.44
+1338,2025-12-23,West,Mumbai,Home Appliances,Refrigerator,Aman,6,45879.56,0.0,275277.36,46520.61,4.5,UPI,Dec,12,16.9
+1339,2025-11-12,North,Jaipur,Office,Printer,Anjali,3,27652.14,0.1,74660.78,15178.91,5.0,UPI,Nov,11,20.33
+1340,2025-11-27,West,Mumbai,Electronics,Smartwatch,Neha,4,15313.11,0.05,58189.82,11663.33,3.7,Cash,Nov,11,20.04
+1341,2025-12-31,South,Hyderabad,Electronics,Laptop,Anjali,3,59314.7,0.0,177944.1,52226.16,4.3,UPI,Dec,12,29.35
+1342,2025-10-18,North,Lucknow,Office,Monitor,Rahul,4,27066.28,0.0,108265.12,19389.34,4.9,Debit Card,Oct,10,17.91
+1343,2025-01-03,East,Kolkata,Home Appliances,Microwave,Anjali,5,15714.26,0.1,70714.17,14431.29,3.6,Credit Card,Jan,1,20.41
+1344,2025-07-30,West,Ahmedabad,Accessories,Power Bank,Priya,7,2779.29,0.05,18482.28,2606.9,4.3,Net Banking,Jul,7,14.1
+1345,2025-09-03,West,Surat,Accessories,USB Cable,Rahul,3,206.02,0.15,525.35,153.94,4.2,UPI,Sep,9,29.3
+1346,2025-12-11,East,Bhubaneswar,Home Appliances,Refrigerator,Neha,4,53617.31,0.05,203745.78,67439.86,4.5,UPI,Dec,12,33.1
+1347,2025-07-28,West,Pune,Electronics,Smartphone,Priya,7,45501.41,0.0,318509.87,86361.1,5.0,Net Banking,Jul,7,27.11
+1348,2025-07-03,West,Mumbai,Electronics,Laptop,Anjali,2,82520.64,0.15,140285.09,33673.22,3.8,Credit Card,Jul,7,24.0
+1349,2025-10-26,North,Chandigarh,Electronics,Smartphone,Rahul,8,15636.31,0.1,112581.43,36126.41,4.6,Credit Card,Oct,10,32.09
+1350,2025-08-27,East,Patna,Office,Office Chair,Rohit,1,22691.67,0.2,18153.34,6767.45,5.0,Net Banking,Aug,8,37.28
+1351,2025-08-11,West,Surat,Accessories,Mouse,Aman,4,562.22,0.05,2136.44,588.6,5.0,Net Banking,Aug,8,27.55
+1352,2025-01-11,West,Ahmedabad,Electronics,Smartphone,Aman,2,32422.89,0.05,61603.49,21916.38,3.5,UPI,Jan,1,35.58
+1353,2025-03-25,West,Pune,Electronics,Smartwatch,Neha,8,9315.98,0.0,74527.84,24613.15,3.4,UPI,Mar,3,33.03
+1354,2025-02-08,South,Kochi,Office,Office Chair,Rohit,2,24507.47,0.15,41662.7,14362.75,4.4,Credit Card,Feb,2,34.47
+1355,2025-12-10,North,Lucknow,Electronics,Headphones,Anjali,4,3256.45,0.1,11723.22,4015.96,4.9,UPI,Dec,12,34.26
+1356,2025-12-21,North,Chandigarh,Home Appliances,Refrigerator,Anjali,7,44878.59,0.05,298442.62,54504.13,4.0,UPI,Dec,12,18.26
+1357,2025-08-14,South,Bengaluru,Electronics,Smartphone,Neha,8,40690.13,0.1,292968.94,97318.71,4.9,Net Banking,Aug,8,33.22
+1358,2025-08-07,East,Kolkata,Office,Keyboard,Neha,6,3106.19,0.15,15841.57,4645.75,4.3,Cash,Aug,8,29.33
+1359,2025-10-22,South,Bengaluru,Home Appliances,Air Cooler,Simran,1,8357.03,0.15,7103.48,1829.6,4.2,Cash,Oct,10,25.76
+1360,2025-05-12,West,Surat,Home Appliances,Air Cooler,Priya,7,9352.99,0.1,58923.84,19771.02,5.0,UPI,May,5,33.55
+1361,2025-05-11,North,Jaipur,Accessories,Webcam,Anjali,8,8453.43,0.1,60864.7,17706.72,3.7,Net Banking,May,5,29.09
+1362,2025-07-06,South,Hyderabad,Accessories,Power Bank,Neha,4,1880.48,0.1,6769.73,2214.24,4.5,UPI,Jul,7,32.71
+1363,2025-03-25,North,Jaipur,Office,Printer,Aman,2,27025.39,0.0,54050.78,15654.88,3.7,Credit Card,Mar,3,28.96
+1364,2025-09-30,South,Kochi,Accessories,Mouse,Rohit,8,2856.13,0.05,21706.59,7007.86,3.6,Net Banking,Sep,9,32.28
+1365,2025-08-17,South,Bengaluru,Office,Keyboard,Neha,2,2795.24,0.1,5031.43,1061.73,4.0,Debit Card,Aug,8,21.1
+1366,2025-09-26,East,Bhubaneswar,Electronics,Headphones,Rohit,3,5596.88,0.1,15111.58,2439.83,4.4,Credit Card,Sep,9,16.15
+1367,2025-02-22,North,Chandigarh,Electronics,Laptop,Priya,6,64718.04,0.2,310646.59,58699.23,3.7,UPI,Feb,2,18.9
+1368,2025-08-25,North,Delhi,Electronics,Headphones,Rohit,1,2379.77,0.1,2141.79,711.16,4.5,UPI,Aug,8,33.2
+1369,2025-06-20,East,Kolkata,Electronics,Laptop,Rahul,8,83542.2,0.15,568086.96,163065.16,4.2,Debit Card,Jun,6,28.7
+1370,2025-05-19,South,Bengaluru,Accessories,Power Bank,Simran,7,932.8,0.05,6203.12,1446.87,4.8,Debit Card,May,5,23.32
+1371,2025-01-28,West,Ahmedabad,Home Appliances,Air Cooler,Priya,2,14868.8,0.15,25276.96,7544.04,5.0,Credit Card,Jan,1,29.85
+1372,2025-09-04,South,Hyderabad,Electronics,Headphones,Anjali,8,2167.34,0.05,16471.78,5227.29,3.8,Credit Card,Sep,9,31.73
+1373,2025-04-07,West,Surat,Accessories,USB Cable,Aman,4,1125.06,0.0,4500.24,1450.89,3.5,Credit Card,Apr,4,32.24
+1374,2025-01-25,West,Ahmedabad,Electronics,Smartphone,Rahul,1,14584.15,0.1,13125.74,2612.96,4.6,Credit Card,Jan,1,19.91
+1375,2025-06-01,West,Pune,Accessories,Mouse,Priya,4,417.88,0.15,1420.79,454.84,4.5,Credit Card,Jun,6,32.01
+1376,2025-05-12,South,Hyderabad,Electronics,Smartphone,Priya,6,20196.22,0.15,103000.72,24214.31,4.3,Cash,May,5,23.51
+1377,2025-08-02,North,Delhi,Home Appliances,Washing Machine,Aman,2,47921.82,0.05,91051.46,21573.76,3.4,UPI,Aug,8,23.69
+1378,2025-03-11,West,Surat,Electronics,Headphones,Anjali,2,5678.9,0.0,11357.8,1936.22,4.0,Credit Card,Mar,3,17.05
+1379,2025-02-09,South,Bengaluru,Accessories,Webcam,Simran,5,7699.13,0.1,34646.08,12344.5,4.0,UPI,Feb,2,35.63
+1380,2025-12-15,North,Lucknow,Home Appliances,Refrigerator,Neha,3,56486.73,0.1,152514.17,38471.69,3.7,UPI,Dec,12,25.22
+1381,2025-07-24,East,Patna,Home Appliances,Refrigerator,Rohit,2,61843.31,0.15,105133.63,39148.94,3.7,UPI,Jul,7,37.24
+1382,2025-02-21,North,Delhi,Home Appliances,Air Cooler,Aman,1,17873.18,0.05,16979.52,4098.32,4.5,Credit Card,Feb,2,24.14
+1383,2025-12-01,West,Pune,Accessories,Webcam,Aman,7,4219.2,0.0,29534.4,7272.71,4.3,Credit Card,Dec,12,24.62
+1384,2025-09-19,East,Bhubaneswar,Home Appliances,Refrigerator,Rahul,5,50941.26,0.05,241970.98,65286.25,3.9,UPI,Sep,9,26.98
+1385,2025-03-01,North,Jaipur,Electronics,Headphones,Priya,2,4814.69,0.15,8184.97,2497.79,4.5,Debit Card,Mar,3,30.52
+1386,2025-09-30,West,Pune,Electronics,Smartwatch,Arjun,7,6206.71,0.1,39102.27,6051.63,3.4,Debit Card,Sep,9,15.48
+1387,2025-04-10,East,Bhubaneswar,Accessories,Webcam,Neha,5,3897.39,0.05,18512.6,5900.32,3.9,Credit Card,Apr,4,31.87
+1388,2025-05-08,East,Ranchi,Electronics,Smartphone,Neha,3,19816.49,0.0,59449.47,9646.29,3.7,UPI,May,5,16.23
+1389,2025-10-11,South,Chennai,Home Appliances,Washing Machine,Rahul,7,34072.4,0.1,214656.12,32209.51,4.3,Net Banking,Oct,10,15.01
+1390,2025-04-13,East,Kolkata,Electronics,Smartphone,Neha,2,44353.11,0.0,88706.22,17082.04,4.0,Credit Card,Apr,4,19.26
+1391,2025-06-20,West,Ahmedabad,Accessories,USB Cable,Anjali,5,1140.33,0.05,5416.57,1565.55,4.0,Cash,Jun,6,28.9
+1392,2025-04-06,North,Jaipur,Home Appliances,Air Cooler,Priya,7,16612.26,0.05,110471.53,41810.05,4.3,Net Banking,Apr,4,37.85
+1393,2025-12-03,West,Mumbai,Accessories,Webcam,Arjun,6,7540.73,0.0,45244.38,13042.12,3.6,Debit Card,Dec,12,28.83
+1394,2025-11-12,North,Jaipur,Office,Printer,Rohit,1,14003.33,0.05,13303.16,3066.9,5.0,UPI,Nov,11,23.05
+1395,2025-09-13,West,Mumbai,Electronics,Laptop,Arjun,7,70443.9,0.1,443796.57,72999.43,4.0,UPI,Sep,9,16.45
+1396,2025-01-25,East,Ranchi,Electronics,Smartphone,Arjun,3,22053.95,0.15,56237.57,8571.71,3.7,UPI,Jan,1,15.24
+1397,2025-03-05,North,Delhi,Home Appliances,Washing Machine,Priya,8,30120.53,0.1,216867.82,61960.26,4.1,UPI,Mar,3,28.57
+1398,2025-08-27,North,Chandigarh,Home Appliances,Air Cooler,Anjali,2,17685.6,0.0,35371.2,8896.27,3.9,Credit Card,Aug,8,25.15
+1399,2025-09-20,North,Lucknow,Home Appliances,Air Cooler,Aman,5,7118.35,0.15,30252.99,5646.55,3.7,Cash,Sep,9,18.66
+1400,2025-03-31,North,Chandigarh,Electronics,Headphones,Priya,6,7120.68,0.05,40587.88,12189.37,3.7,Debit Card,Mar,3,30.03
+1401,2025-05-04,West,Mumbai,Electronics,Smartwatch,Priya,4,13253.99,0.0,53015.96,12868.09,4.4,UPI,May,5,24.27
+1402,2025-10-08,North,Chandigarh,Home Appliances,Air Cooler,Neha,5,14156.37,0.15,60164.57,14417.76,4.5,UPI,Oct,10,23.96
+1403,2025-05-21,North,Jaipur,Electronics,Smartphone,Arjun,7,26504.37,0.05,176254.06,57247.58,3.3,Debit Card,May,5,32.48
+1404,2025-05-28,East,Ranchi,Electronics,Laptop,Priya,6,52034.26,0.1,280985.0,101242.92,3.8,UPI,May,5,36.03
+1405,2025-10-17,North,Delhi,Electronics,Headphones,Aman,2,1997.51,0.15,3395.77,752.97,4.7,UPI,Oct,10,22.17
+1406,2025-10-15,East,Ranchi,Home Appliances,Washing Machine,Rohit,1,34550.82,0.1,31095.74,7003.8,4.2,UPI,Oct,10,22.52
+1407,2025-04-17,North,Lucknow,Home Appliances,Air Cooler,Neha,7,13238.31,0.15,78767.94,29173.02,3.6,Debit Card,Apr,4,37.04
+1408,2025-04-16,West,Surat,Electronics,Headphones,Rahul,3,7858.23,0.2,18859.75,6555.29,3.7,UPI,Apr,4,34.76
+1409,2025-07-01,East,Ranchi,Electronics,Smartphone,Anjali,6,30449.68,0.0,182698.08,68619.08,4.5,UPI,Jul,7,37.56
+1410,2025-12-27,East,Patna,Electronics,Smartwatch,Neha,1,5791.18,0.15,4922.5,1817.39,4.1,Debit Card,Dec,12,36.92
+1411,2025-06-09,South,Chennai,Home Appliances,Refrigerator,Rahul,1,45940.16,0.1,41346.14,7706.02,4.1,Debit Card,Jun,6,18.64
+1412,2025-05-04,West,Pune,Electronics,Headphones,Aman,2,6677.58,0.0,13355.16,2221.07,4.8,Credit Card,May,5,16.63
+1413,2025-12-25,South,Chennai,Home Appliances,Refrigerator,Simran,6,52041.04,0.15,265409.3,45883.38,4.2,Net Banking,Dec,12,17.29
+1414,2025-07-25,West,Mumbai,Accessories,Mouse,Anjali,5,1200.5,0.1,5402.25,826.43,4.0,UPI,Jul,7,15.3
+1415,2025-12-31,North,Lucknow,Accessories,Mouse,Aman,6,2047.65,0.05,11671.61,4316.25,4.4,Cash,Dec,12,36.98
+1416,2025-07-18,North,Lucknow,Electronics,Laptop,Anjali,4,65730.14,0.1,236628.5,84044.72,4.3,Credit Card,Jul,7,35.52
+1417,2025-09-13,West,Ahmedabad,Accessories,Mouse,Rohit,1,2251.56,0.1,2026.4,697.95,4.2,Cash,Sep,9,34.44
+1418,2025-10-05,East,Kolkata,Home Appliances,Refrigerator,Rohit,1,42545.49,0.05,40418.22,14421.43,4.6,UPI,Oct,10,35.68
+1419,2025-02-23,South,Bengaluru,Electronics,Smartwatch,Priya,6,17931.32,0.05,102208.52,30988.95,3.0,Credit Card,Feb,2,30.32
+1420,2025-11-22,East,Ranchi,Electronics,Headphones,Arjun,5,6221.84,0.1,27998.28,5979.84,4.0,Debit Card,Nov,11,21.36
+1421,2025-06-16,West,Pune,Accessories,Power Bank,Rahul,5,2781.35,0.1,12516.08,2450.65,4.1,Debit Card,Jun,6,19.58
+1422,2025-07-30,North,Chandigarh,Accessories,Webcam,Rahul,7,3616.97,0.1,22786.91,5698.33,3.0,UPI,Jul,7,25.01
+1423,2025-08-28,North,Chandigarh,Home Appliances,Microwave,Priya,2,10506.11,0.05,19961.61,3117.79,3.1,Credit Card,Aug,8,15.62
+1424,2025-08-18,East,Ranchi,Accessories,Webcam,Aman,4,5585.79,0.1,20108.84,5880.68,4.2,Debit Card,Aug,8,29.24
+1425,2025-11-20,North,Jaipur,Office,Office Chair,Priya,5,12172.43,0.1,54775.94,11186.71,3.8,Net Banking,Nov,11,20.42
+1426,2025-03-16,West,Ahmedabad,Home Appliances,Microwave,Rohit,1,12550.37,0.05,11922.85,4186.02,4.6,Credit Card,Mar,3,35.11
+1427,2025-11-09,South,Chennai,Home Appliances,Refrigerator,Rahul,6,47766.92,0.0,286601.52,74564.34,4.3,UPI,Nov,11,26.02
+1428,2025-02-16,East,Bhubaneswar,Office,Monitor,Arjun,1,20295.34,0.15,17251.04,3869.34,4.1,Net Banking,Feb,2,22.43
+1429,2025-11-26,South,Hyderabad,Home Appliances,Washing Machine,Simran,4,37255.55,0.05,141571.09,48274.45,4.0,Debit Card,Nov,11,34.1
+1430,2025-08-06,North,Lucknow,Home Appliances,Refrigerator,Rahul,8,29436.74,0.05,223719.22,41897.5,4.1,Credit Card,Aug,8,18.73
+1431,2025-10-26,East,Bhubaneswar,Electronics,Smartwatch,Simran,8,7093.05,0.1,51069.96,8743.94,4.9,Credit Card,Oct,10,17.12
+1432,2025-02-08,South,Chennai,Electronics,Headphones,Rohit,4,6581.59,0.15,22377.41,4295.73,3.3,UPI,Feb,2,19.2
+1433,2025-09-10,North,Jaipur,Accessories,USB Cable,Simran,6,336.01,0.1,1814.45,340.38,2.7,Net Banking,Sep,9,18.76
+1434,2025-09-06,West,Pune,Accessories,USB Cable,Arjun,7,798.83,0.2,4473.45,1607.44,3.6,Cash,Sep,9,35.93
+1435,2025-08-23,North,Lucknow,Office,Keyboard,Priya,6,2338.09,0.0,14028.54,4693.56,5.0,Net Banking,Aug,8,33.46
+1436,2025-04-05,West,Surat,Electronics,Smartwatch,Neha,5,7973.09,0.0,39865.45,13061.44,4.0,Net Banking,Apr,4,32.76
+1437,2025-01-25,South,Bengaluru,Home Appliances,Air Cooler,Anjali,7,16395.51,0.1,103291.71,33784.96,4.7,UPI,Jan,1,32.71
+1438,2025-08-03,West,Mumbai,Home Appliances,Washing Machine,Rahul,2,42633.93,0.0,85267.86,23359.98,5.0,UPI,Aug,8,27.4
+1439,2025-09-23,North,Lucknow,Home Appliances,Air Cooler,Rahul,5,10773.52,0.2,43094.08,7237.41,3.6,Credit Card,Sep,9,16.79
+1440,2025-03-26,North,Chandigarh,Home Appliances,Refrigerator,Rohit,1,69756.19,0.1,62780.57,9395.12,3.8,UPI,Mar,3,14.97
+1441,2025-11-23,North,Delhi,Accessories,Mouse,Arjun,1,2078.49,0.05,1974.57,471.11,3.0,Net Banking,Nov,11,23.86
+1442,2025-07-07,North,Chandigarh,Office,Office Chair,Simran,3,12162.79,0.1,32839.53,6735.1,3.0,UPI,Jul,7,20.51
+1443,2025-05-21,North,Chandigarh,Electronics,Smartwatch,Arjun,4,5133.03,0.1,18478.91,5200.16,2.6,UPI,May,5,28.14
+1444,2025-03-09,North,Jaipur,Electronics,Smartphone,Aman,8,37772.47,0.2,241743.81,85204.81,3.9,Credit Card,Mar,3,35.25
+1445,2025-01-25,North,Jaipur,Office,Monitor,Rahul,5,23867.82,0.05,113372.14,17982.61,4.0,Credit Card,Jan,1,15.86
+1446,2025-05-27,West,Mumbai,Office,Monitor,Simran,4,30426.81,0.1,109536.52,25043.1,3.9,Debit Card,May,5,22.86
+1447,2025-05-31,North,Lucknow,Electronics,Headphones,Neha,4,3054.02,0.1,10994.47,1980.91,4.3,UPI,May,5,18.02
+1448,2025-04-09,North,Lucknow,Home Appliances,Washing Machine,Rahul,7,37304.1,0.1,235015.83,85968.2,4.3,Debit Card,Apr,4,36.58
+1449,2025-06-22,North,Chandigarh,Office,Monitor,Rahul,8,31749.24,0.0,253993.92,71580.46,3.4,Debit Card,Jun,6,28.18
+1450,2025-12-18,South,Hyderabad,Electronics,Headphones,Anjali,1,2297.91,0.05,2183.01,664.5,3.5,UPI,Dec,12,30.44
+1451,2025-10-30,North,Jaipur,Home Appliances,Air Cooler,Aman,6,12766.72,0.05,72770.3,14645.98,3.4,Credit Card,Oct,10,20.13
+1452,2025-03-18,South,Kochi,Electronics,Laptop,Simran,4,47741.79,0.1,171870.44,53423.47,3.9,UPI,Mar,3,31.08
+1453,2025-11-27,South,Chennai,Electronics,Headphones,Rahul,8,5176.83,0.0,41414.64,10033.77,3.6,UPI,Nov,11,24.23
+1454,2025-07-09,East,Kolkata,Electronics,Smartwatch,Rahul,2,4386.28,0.15,7456.68,1765.24,4.9,Cash,Jul,7,23.67
+1455,2025-01-25,West,Ahmedabad,Electronics,Smartphone,Aman,2,19773.76,0.05,37570.14,7147.12,3.5,Credit Card,Jan,1,19.02
+1456,2025-05-02,North,Delhi,Electronics,Headphones,Priya,2,6116.89,0.1,11010.4,3618.47,3.0,UPI,May,5,32.86
+1457,2025-11-25,East,Ranchi,Office,Printer,Neha,2,14102.45,0.15,23974.16,8994.31,5.0,Debit Card,Nov,11,37.52
+1458,2025-04-03,West,Pune,Office,Printer,Simran,8,13606.09,0.1,97963.85,29708.68,3.3,UPI,Apr,4,30.33
+1459,2025-04-27,North,Delhi,Electronics,Laptop,Anjali,5,54425.51,0.1,244914.8,79015.41,4.5,UPI,Apr,4,32.26
+1460,2025-03-01,North,Chandigarh,Accessories,Mouse,Rohit,6,2829.81,0.05,16129.92,2698.39,4.5,UPI,Mar,3,16.73
+1461,2025-10-03,South,Bengaluru,Electronics,Laptop,Priya,7,77818.94,0.1,490259.32,100862.67,3.6,UPI,Oct,10,20.57
+1462,2025-07-11,East,Bhubaneswar,Home Appliances,Microwave,Arjun,6,14851.11,0.15,75740.66,12253.27,3.9,Credit Card,Jul,7,16.18
+1463,2025-02-04,West,Mumbai,Office,Office Chair,Anjali,3,12533.53,0.15,31960.5,5216.61,4.5,UPI,Feb,2,16.32
+1464,2025-03-24,West,Ahmedabad,Accessories,Power Bank,Simran,2,3543.14,0.05,6731.97,1084.95,3.8,UPI,Mar,3,16.12
+1465,2025-10-12,South,Hyderabad,Home Appliances,Air Cooler,Neha,7,8775.36,0.0,61427.52,18741.82,4.3,UPI,Oct,10,30.51
+1466,2025-06-25,South,Kochi,Electronics,Headphones,Aman,4,6721.23,0.05,25540.67,4904.53,4.3,Cash,Jun,6,19.2
+1467,2025-06-06,West,Surat,Office,Keyboard,Rohit,6,4454.09,0.05,25388.31,4409.36,4.4,Debit Card,Jun,6,17.37
+1468,2025-06-14,South,Hyderabad,Home Appliances,Air Cooler,Simran,8,15944.51,0.15,108422.67,16900.08,4.6,Credit Card,Jun,6,15.59
+1469,2025-09-10,West,Ahmedabad,Accessories,Webcam,Rahul,2,2544.35,0.05,4834.26,808.62,4.7,UPI,Sep,9,16.73
+1470,2025-07-09,West,Mumbai,Electronics,Smartwatch,Neha,8,8593.39,0.2,54997.7,8867.63,4.9,UPI,Jul,7,16.12
+1471,2025-03-20,South,Bengaluru,Electronics,Smartphone,Neha,5,30948.59,0.0,154742.95,54275.6,3.7,Credit Card,Mar,3,35.07
+1472,2025-07-28,South,Bengaluru,Home Appliances,Refrigerator,Neha,5,46059.12,0.15,195751.26,65190.84,4.0,Cash,Jul,7,33.3
+1473,2025-05-08,South,Bengaluru,Electronics,Headphones,Anjali,5,6314.38,0.1,28414.71,5707.75,4.6,UPI,May,5,20.09
+1474,2025-01-16,South,Bengaluru,Electronics,Laptop,Simran,2,83793.43,0.0,167586.86,26880.87,3.8,Cash,Jan,1,16.04
+1475,2025-06-11,North,Jaipur,Office,Printer,Rahul,1,23652.67,0.05,22470.04,4733.65,3.5,UPI,Jun,6,21.07
+1476,2025-02-01,East,Bhubaneswar,Electronics,Smartwatch,Anjali,6,16726.53,0.05,95341.22,34997.92,3.7,UPI,Feb,2,36.71
+1477,2025-04-23,South,Chennai,Home Appliances,Refrigerator,Neha,7,44988.25,0.15,267680.09,45348.08,4.5,UPI,Apr,4,16.94
+1478,2025-11-10,North,Lucknow,Home Appliances,Washing Machine,Priya,6,43372.32,0.05,247222.22,61999.68,4.7,Net Banking,Nov,11,25.08
+1479,2025-12-29,North,Jaipur,Electronics,Headphones,Arjun,2,3415.99,0.05,6490.38,1190.8,4.7,UPI,Dec,12,18.35
+1480,2025-07-01,North,Chandigarh,Home Appliances,Microwave,Aman,7,9806.86,0.0,68648.02,22396.97,3.8,Credit Card,Jul,7,32.63
+1481,2025-01-22,West,Pune,Home Appliances,Refrigerator,Arjun,1,49166.86,0.2,39333.49,14378.18,3.5,UPI,Jan,1,36.55
+1482,2025-07-26,West,Pune,Office,Keyboard,Aman,4,1232.54,0.0,4930.16,973.15,3.5,UPI,Jul,7,19.74
+1483,2025-07-17,North,Lucknow,Home Appliances,Refrigerator,Anjali,4,63684.04,0.05,241999.35,63915.83,3.9,Cash,Jul,7,26.41
+1484,2025-06-20,North,Lucknow,Accessories,Webcam,Simran,4,6044.45,0.05,22968.91,6649.66,4.0,Credit Card,Jun,6,28.95
+1485,2025-01-16,North,Lucknow,Office,Monitor,Neha,5,16378.33,0.15,69607.9,15513.23,5.0,UPI,Jan,1,22.29
+1486,2025-07-17,West,Pune,Home Appliances,Microwave,Rohit,5,21262.28,0.2,85049.12,12853.32,3.6,Credit Card,Jul,7,15.11
+1487,2025-02-05,North,Chandigarh,Electronics,Laptop,Rahul,7,51353.96,0.15,305556.06,78847.52,3.9,Credit Card,Feb,2,25.8
+1488,2025-03-20,East,Kolkata,Electronics,Laptop,Rohit,7,68899.93,0.15,409954.58,94246.91,5.0,Cash,Mar,3,22.99
+1489,2025-04-15,South,Chennai,Office,Monitor,Rahul,7,17610.86,0.15,104784.62,22495.74,3.2,Credit Card,Apr,4,21.47
+1490,2025-07-10,East,Patna,Office,Office Chair,Simran,8,16730.24,0.05,127149.82,23171.85,4.3,UPI,Jul,7,18.22
+1491,2025-07-06,West,Pune,Home Appliances,Washing Machine,Arjun,7,55579.99,0.05,369606.93,103871.39,4.2,Cash,Jul,7,28.1
+1492,2025-04-11,South,Bengaluru,Home Appliances,Refrigerator,Neha,6,49547.07,0.05,282418.3,101235.02,3.7,Net Banking,Apr,4,35.85
+1493,2025-12-18,South,Chennai,Accessories,Webcam,Aman,5,8445.45,0.1,38004.52,9137.22,3.6,Credit Card,Dec,12,24.04
+1494,2025-06-01,North,Delhi,Electronics,Smartwatch,Rohit,5,7172.68,0.05,34070.23,9904.22,4.5,Debit Card,Jun,6,29.07
+1495,2025-05-12,West,Surat,Home Appliances,Microwave,Neha,1,20213.43,0.05,19202.76,4996.41,4.3,UPI,May,5,26.02
+1496,2025-08-05,East,Bhubaneswar,Accessories,USB Cable,Arjun,3,1020.85,0.05,2909.42,470.48,3.9,Credit Card,Aug,8,16.17
+1497,2025-03-17,West,Ahmedabad,Office,Printer,Anjali,3,26514.85,0.2,63635.64,12096.61,3.2,Credit Card,Mar,3,19.01
+1498,2025-07-08,West,Mumbai,Electronics,Smartphone,Anjali,8,14687.8,0.05,111627.28,22353.23,4.7,Credit Card,Jul,7,20.02
+1499,2025-05-28,North,Delhi,Electronics,Smartphone,Neha,7,20774.77,0.1,130881.05,48890.85,3.6,Credit Card,May,5,37.36
+1500,2025-01-02,South,Chennai,Electronics,Smartphone,Aman,5,34577.12,0.1,155597.04,33708.33,4.0,Debit Card,Jan,1,21.66
+1501,2025-10-31,North,Jaipur,Electronics,Headphones,Rohit,7,2848.01,0.05,18939.27,6567.98,4.5,Net Banking,Oct,10,34.68
+1502,2025-09-25,East,Ranchi,Accessories,Webcam,Simran,4,3820.6,0.1,13754.16,5000.66,4.3,Net Banking,Sep,9,36.36
+1503,2025-01-18,South,Hyderabad,Office,Printer,Rohit,7,16053.62,0.1,101137.81,24258.85,4.4,UPI,Jan,1,23.99
+1504,2025-03-10,North,Chandigarh,Accessories,Mouse,Neha,5,2237.17,0.0,11185.85,3873.31,3.9,UPI,Mar,3,34.63
+1505,2025-11-24,South,Hyderabad,Office,Monitor,Neha,3,26007.04,0.05,74120.06,23450.14,3.6,UPI,Nov,11,31.64
+1506,2025-06-18,West,Mumbai,Electronics,Smartphone,Neha,1,46897.6,0.1,42207.84,9955.14,4.4,UPI,Jun,6,23.59
+1507,2025-03-26,East,Ranchi,Home Appliances,Microwave,Priya,1,20839.06,0.1,18755.15,6299.7,4.0,UPI,Mar,3,33.59
+1508,2025-11-25,South,Chennai,Electronics,Laptop,Priya,5,77760.55,0.15,330482.34,110848.25,3.0,UPI,Nov,11,33.54
+1509,2025-09-10,East,Bhubaneswar,Office,Monitor,Simran,2,23070.62,0.0,46141.24,7640.2,3.3,Debit Card,Sep,9,16.56
+1510,2025-09-03,West,Pune,Electronics,Headphones,Neha,6,1478.35,0.1,7983.09,1614.51,3.7,Credit Card,Sep,9,20.22
+1511,2025-04-30,West,Surat,Electronics,Laptop,Neha,8,55647.44,0.05,422920.54,81234.55,3.9,Cash,Apr,4,19.21
+1512,2025-10-10,North,Delhi,Office,Office Chair,Simran,1,24623.63,0.0,24623.63,9141.51,5.0,UPI,Oct,10,37.12
+1513,2025-12-09,North,Chandigarh,Home Appliances,Refrigerator,Neha,2,62979.71,0.0,125959.42,35976.18,4.7,Credit Card,Dec,12,28.56
+1514,2025-04-20,South,Kochi,Electronics,Smartwatch,Priya,7,6086.04,0.1,38342.05,5678.23,4.3,Net Banking,Apr,4,14.81
+1515,2025-06-10,East,Ranchi,Home Appliances,Washing Machine,Neha,5,45969.28,0.05,218354.08,72416.84,3.7,UPI,Jun,6,33.16
+1516,2025-11-05,North,Jaipur,Accessories,Mouse,Rahul,6,827.96,0.05,4719.37,1404.55,3.8,Cash,Nov,11,29.76
+1517,2025-07-05,South,Kochi,Accessories,Webcam,Simran,5,8727.64,0.15,37092.47,7908.84,3.9,UPI,Jul,7,21.32
+1518,2025-07-07,West,Ahmedabad,Accessories,Mouse,Neha,4,899.08,0.1,3236.69,1127.96,4.6,UPI,Jul,7,34.85
+1519,2025-09-05,West,Surat,Home Appliances,Microwave,Rohit,8,11514.49,0.0,92115.92,26757.84,4.5,Net Banking,Sep,9,29.05
+1520,2025-08-09,South,Bengaluru,Electronics,Headphones,Priya,5,6961.43,0.0,34807.15,11526.44,3.6,Debit Card,Aug,8,33.12
+1521,2025-04-14,East,Kolkata,Electronics,Smartwatch,Priya,5,9410.3,0.05,44698.92,16584.4,2.7,Debit Card,Apr,4,37.1
+1522,2025-11-08,North,Jaipur,Accessories,Mouse,Priya,5,1557.71,0.1,7009.7,2052.32,4.2,Net Banking,Nov,11,29.28
+1523,2025-06-30,South,Kochi,Office,Printer,Neha,2,28376.28,0.0,56752.56,18357.12,3.6,UPI,Jun,6,32.35
+1524,2025-01-04,West,Surat,Office,Printer,Neha,2,16318.42,0.15,27741.31,7648.63,3.2,Cash,Jan,1,27.57
+1525,2025-03-04,East,Bhubaneswar,Office,Office Chair,Neha,7,14784.55,0.05,98317.26,19843.49,4.0,UPI,Mar,3,20.18
+1526,2025-09-30,South,Hyderabad,Accessories,USB Cable,Priya,7,1078.56,0.0,7549.92,2254.81,3.1,Debit Card,Sep,9,29.87
+1527,2025-02-28,South,Hyderabad,Electronics,Laptop,Rohit,7,76127.41,0.15,452958.09,116905.0,3.6,Credit Card,Feb,2,25.81
+1528,2025-08-04,South,Chennai,Home Appliances,Microwave,Priya,3,17760.44,0.05,50617.25,13462.87,4.7,Credit Card,Aug,8,26.6
+1529,2025-07-14,East,Bhubaneswar,Accessories,USB Cable,Simran,1,654.59,0.0,654.59,243.97,4.4,UPI,Jul,7,37.27
+1530,2025-03-25,North,Chandigarh,Electronics,Laptop,Simran,2,58089.46,0.15,98752.08,22100.72,4.3,Debit Card,Mar,3,22.38
+1531,2025-03-03,South,Kochi,Office,Printer,Neha,1,11632.35,0.0,11632.35,3491.39,4.0,Net Banking,Mar,3,30.01
+1532,2025-10-24,North,Delhi,Home Appliances,Washing Machine,Arjun,4,48967.51,0.1,176283.04,44921.81,4.4,UPI,Oct,10,25.48
+1533,2025-08-19,East,Bhubaneswar,Electronics,Laptop,Priya,2,47117.63,0.0,94235.26,25231.21,3.4,UPI,Aug,8,26.77
+1534,2025-11-02,North,Jaipur,Office,Monitor,Arjun,1,19686.68,0.2,15749.34,5036.49,5.0,Credit Card,Nov,11,31.98
+1535,2025-03-12,South,Bengaluru,Accessories,Webcam,Rohit,7,8715.44,0.0,61008.08,15169.47,3.9,Credit Card,Mar,3,24.86
+1536,2025-07-17,West,Ahmedabad,Home Appliances,Refrigerator,Rohit,2,51443.21,0.1,92597.78,33352.12,4.4,UPI,Jul,7,36.02
+1537,2025-08-25,South,Hyderabad,Electronics,Smartwatch,Arjun,5,3847.99,0.05,18277.95,3818.41,3.3,Credit Card,Aug,8,20.89
+1538,2025-12-03,East,Patna,Accessories,Power Bank,Rohit,2,2624.58,0.2,4199.33,1053.99,3.7,UPI,Dec,12,25.1
+1539,2025-09-15,South,Kochi,Office,Printer,Aman,5,29894.69,0.2,119578.76,38646.46,4.1,UPI,Sep,9,32.32
+1540,2025-05-26,North,Lucknow,Office,Printer,Priya,3,26592.46,0.0,79777.38,22953.24,4.0,Credit Card,May,5,28.77
+1541,2025-09-22,West,Surat,Electronics,Headphones,Rahul,3,5120.12,0.05,14592.34,3074.35,4.4,UPI,Sep,9,21.07
+1542,2025-11-11,North,Lucknow,Home Appliances,Washing Machine,Aman,8,54102.31,0.1,389536.63,67302.74,3.7,UPI,Nov,11,17.28
+1543,2025-03-23,West,Pune,Accessories,USB Cable,Rahul,2,540.65,0.0,1081.3,342.78,5.0,UPI,Mar,3,31.7
+1544,2025-02-04,East,Bhubaneswar,Electronics,Smartwatch,Simran,8,15480.47,0.05,117651.57,35643.8,4.4,Credit Card,Feb,2,30.3
+1545,2025-06-08,North,Chandigarh,Electronics,Headphones,Rohit,8,1535.2,0.0,12281.6,2464.29,4.1,Debit Card,Jun,6,20.06
+1546,2025-04-18,West,Surat,Home Appliances,Refrigerator,Neha,4,57219.31,0.05,217433.38,56739.19,5.0,UPI,Apr,4,26.09
+1547,2025-02-14,West,Pune,Home Appliances,Microwave,Aman,2,7455.31,0.05,14165.09,4329.98,4.2,UPI,Feb,2,30.57
+1548,2025-11-28,South,Bengaluru,Office,Office Chair,Aman,2,22553.84,0.05,42852.3,13828.42,4.3,UPI,Nov,11,32.27
+1549,2025-08-07,South,Bengaluru,Home Appliances,Air Cooler,Priya,3,16459.03,0.15,41970.53,13514.59,4.0,UPI,Aug,8,32.2
+1550,2025-10-23,North,Jaipur,Accessories,Power Bank,Arjun,4,2862.35,0.05,10876.93,3974.24,3.8,Debit Card,Oct,10,36.54
+1551,2025-03-18,South,Kochi,Electronics,Headphones,Arjun,7,6410.47,0.0,44873.29,7766.19,4.7,,Mar,3,17.31
+1552,2025-02-09,South,Kochi,Electronics,Headphones,Neha,2,2972.82,0.1,5351.08,891.7,5.0,Credit Card,Feb,2,16.66
+1553,2025-04-26,South,Kochi,Electronics,Laptop,Priya,2,67140.08,0.15,114138.14,39958.94,3.9,Credit Card,Apr,4,35.01
+1554,2025-07-18,South,Bengaluru,Accessories,Mouse,Arjun,6,1190.72,0.1,6429.89,1196.54,4.2,Debit Card,Jul,7,18.61
+1555,2025-12-01,East,Kolkata,Home Appliances,Refrigerator,Rohit,6,54088.33,0.15,275850.48,88152.54,4.1,UPI,Dec,12,31.96
+1556,2025-06-19,South,Kochi,Office,Printer,Arjun,6,9373.98,0.0,56243.88,9532.74,4.7,Credit Card,Jun,6,16.95
+1557,2025-11-11,West,Surat,Accessories,Mouse,,5,2329.98,0.0,11649.9,4112.7,3.9,Credit Card,Nov,11,35.3
+1558,2025-08-14,West,Surat,Office,Keyboard,Priya,8,3160.34,0.05,24018.58,5442.95,3.8,Credit Card,Aug,8,22.66
+1559,2025-01-03,West,Mumbai,Accessories,Mouse,Rohit,3,2995.32,0.1,8087.36,1449.81,4.8,UPI,Jan,1,17.93
+1560,2025-04-13,West,Ahmedabad,Home Appliances,Microwave,Aman,2,10189.96,0.15,17322.93,3666.23,4.8,Credit Card,Apr,4,21.16
+1561,2025-09-22,South,Kochi,Office,Keyboard,Aman,4,3456.67,0.05,13135.35,2054.96,4.5,Net Banking,Sep,9,15.64
+1562,2025-08-06,East,Kolkata,Office,Keyboard,Anjali,8,1853.02,0.05,14082.95,3097.34,4.0,UPI,Aug,8,21.99
+1563,2025-09-16,West,Ahmedabad,Accessories,Webcam,Arjun,5,4944.78,0.15,21015.32,4269.51,5.0,UPI,Sep,9,20.32
+1564,2025-09-21,South,Hyderabad,Electronics,Laptop,Neha,6,56441.66,0.15,287852.47,56877.24,4.1,UPI,Sep,9,19.76
+1565,2025-10-29,South,Bengaluru,Home Appliances,Refrigerator,Rohit,2,29110.9,0.1,52399.62,10763.48,4.0,Credit Card,Oct,10,20.54
+1566,2025-08-20,North,Jaipur,Electronics,Smartphone,Anjali,5,20722.69,0.05,98432.78,29145.21,4.3,Credit Card,Aug,8,29.61
+1567,2025-03-31,South,Bengaluru,Office,Office Chair,Arjun,5,19312.41,0.1,86905.84,28730.06,3.6,UPI,Mar,3,33.06
+1568,2025-03-14,West,Mumbai,Electronics,Smartphone,Aman,6,19916.36,0.05,113523.25,26730.01,,UPI,Mar,3,23.55
+1569,2025-03-07,North,Jaipur,Accessories,Webcam,Priya,4,6546.24,0.15,22257.22,6929.29,3.3,Net Banking,Mar,3,31.13
+1570,2025-08-25,East,Patna,Office,Keyboard,Anjali,6,1456.33,0.1,7864.18,2897.64,4.7,Credit Card,Aug,8,36.85
+1571,2025-02-04,West,Surat,Accessories,Webcam,Rahul,3,7152.9,0.05,20385.76,6979.63,4.6,Debit Card,Feb,2,34.24
+1572,2025-03-09,South,Hyderabad,Electronics,Headphones,Rohit,7,3187.29,0.15,18964.38,6954.11,5.0,Cash,Mar,3,36.67
+1573,2025-09-16,North,Delhi,Accessories,Mouse,Priya,2,2862.98,0.15,4867.07,1652.37,4.1,Net Banking,Sep,9,33.95
+1574,2025-11-29,South,Kochi,Electronics,Smartphone,Aman,1,15999.75,0.1,14399.78,3692.85,4.4,Credit Card,Nov,11,25.65
+1575,2025-05-08,South,Kochi,Office,Office Chair,Simran,4,21800.38,0.0,87201.52,13804.39,3.8,Debit Card,May,5,15.83
+1576,2025-03-07,East,Ranchi,Electronics,Headphones,Rahul,6,3009.49,0.0,18056.94,4993.9,4.7,Credit Card,Mar,3,27.66
+1577,2025-03-14,South,Bengaluru,Electronics,Smartwatch,Rahul,6,2606.03,0.2,12508.94,1794.48,3.5,Debit Card,Mar,3,14.35
+1578,2025-10-24,West,Mumbai,Accessories,Webcam,Neha,7,6229.76,0.05,41427.9,14964.07,4.5,Credit Card,Oct,10,36.12
+1579,2025-04-16,South,Hyderabad,Electronics,Laptop,Simran,1,55769.95,0.05,52981.45,19277.39,4.3,Debit Card,Apr,4,36.39
+1580,2025-05-23,South,Chennai,Electronics,Laptop,Simran,2,58480.03,0.0,116960.06,21342.77,4.0,UPI,May,5,18.25
+1581,2025-04-24,East,Ranchi,Electronics,Smartphone,Anjali,7,51111.27,0.0,357778.89,135351.22,5.0,UPI,Apr,4,37.83
+1582,2025-10-27,West,Mumbai,Electronics,Headphones,Priya,2,3541.29,0.0,7082.58,2182.42,3.6,UPI,Oct,10,30.81
+1583,2025-01-29,West,Mumbai,Electronics,Laptop,Rohit,6,60400.15,0.05,344280.86,88309.82,4.4,,Jan,1,25.65
+1584,2025-05-10,North,Delhi,Office,Keyboard,Neha,2,3197.3,0.05,6074.87,1862.47,4.3,Credit Card,May,5,30.66
+1585,2025-10-27,East,Ranchi,Electronics,Laptop,Simran,6,78878.14,0.0,473268.84,138776.79,4.2,Credit Card,Oct,10,29.32
+1586,2025-02-22,South,Kochi,Home Appliances,Washing Machine,Aman,4,52917.13,0.1,190501.67,43585.93,4.1,Credit Card,Feb,2,22.88
+1587,2025-04-10,North,Jaipur,Office,Printer,Rahul,2,12438.92,0.05,23633.95,8001.0,4.6,Net Banking,Apr,4,33.85
+1588,2025-10-03,East,Patna,Home Appliances,Microwave,Simran,3,7286.49,0.0,21859.47,8201.82,4.3,Credit Card,Oct,10,37.52
+1589,2025-03-24,South,Chennai,Office,Office Chair,Anjali,3,19361.36,0.15,49371.47,15571.49,4.1,UPI,Mar,3,31.54
+1590,2025-05-13,South,Bengaluru,Accessories,USB Cable,Rahul,7,777.51,0.15,4626.18,1014.87,4.2,Credit Card,May,5,21.94
+1591,2025-01-18,North,Jaipur,Accessories,Mouse,Neha,2,2988.68,0.05,5678.49,1979.74,4.5,Net Banking,Jan,1,34.86
+1592,2025-08-04,East,Kolkata,Home Appliances,Washing Machine,Simran,6,25103.83,0.05,143091.83,22957.35,3.9,UPI,Aug,8,16.04
+1593,2025-01-26,East,Patna,Office,Keyboard,Arjun,7,1256.34,0.0,8794.38,1379.09,3.4,UPI,Jan,1,15.68
+1594,2025-03-20,South,Bengaluru,Accessories,Power Bank,Simran,3,3784.33,0.1,10217.69,3676.21,4.0,Net Banking,Mar,3,35.98
+1595,2025-09-04,South,Bengaluru,Office,Monitor,Priya,4,34077.59,0.2,109048.29,16196.16,4.0,Net Banking,Sep,9,14.85
+1596,2025-03-04,South,Kochi,Electronics,Smartphone,Rohit,8,13060.81,0.2,83589.18,23952.18,3.1,Debit Card,Mar,3,28.65
+1597,2025-11-10,North,Lucknow,Office,Keyboard,Anjali,2,2467.85,0.15,4195.34,1225.6,4.3,UPI,Nov,11,29.21
+1598,2025-08-03,West,Ahmedabad,Accessories,USB Cable,Rahul,2,1179.27,0.15,2004.76,465.29,3.8,UPI,Aug,8,23.21
+1599,2025-12-12,West,Pune,Office,Printer,Rohit,3,9662.48,0.15,24639.32,6959.35,4.0,Net Banking,Dec,12,28.24
+1600,2025-06-17,South,Hyderabad,Accessories,Webcam,Rahul,6,3128.27,0.15,15954.18,2807.43,5.0,UPI,Jun,6,17.6
+1601,2025-03-10,North,Delhi,Home Appliances,Microwave,,6,15636.89,0.05,89130.27,12844.88,4.2,UPI,Mar,3,14.41
+1602,2025-04-15,North,Jaipur,Office,Printer,Simran,4,14858.52,0.1,53490.67,14426.7,5.0,Credit Card,Apr,4,26.97
+1603,2025-05-28,East,Bhubaneswar,Office,Monitor,Arjun,1,21102.85,0.15,17937.42,4506.49,3.9,Credit Card,May,5,25.12
+1604,2025-10-18,South,Bengaluru,Home Appliances,Microwave,Aman,7,10797.98,0.0,75585.86,17433.67,4.3,Net Banking,Oct,10,23.06
+1605,2025-04-14,West,Surat,Home Appliances,Air Cooler,Priya,2,12554.97,0.05,23854.44,7364.94,4.2,UPI,Apr,4,30.87
+1606,2025-05-17,North,Lucknow,Electronics,Laptop,Simran,8,88237.32,0.15,600013.78,194353.04,4.2,Debit Card,May,5,32.39
+1607,2025-07-27,East,Ranchi,Accessories,USB Cable,Aman,2,1059.93,0.0,2119.86,658.44,3.5,Credit Card,Jul,7,31.06
+1608,2025-09-27,East,Kolkata,Accessories,Mouse,Rahul,3,1633.82,0.2,3921.17,985.92,,Credit Card,Sep,9,25.14
+1609,2025-06-30,South,Bengaluru,Accessories,USB Cable,Simran,7,1039.12,0.1,6546.46,1563.97,4.2,Net Banking,Jun,6,23.89
+1610,2025-04-30,South,Kochi,Home Appliances,Washing Machine,Simran,5,31076.12,0.0,155380.6,30015.99,4.2,UPI,Apr,4,19.32
+1611,2025-03-21,East,Patna,Home Appliances,Air Cooler,Anjali,3,6984.13,0.05,19904.77,2951.39,3.3,UPI,Mar,3,14.83
+1612,2025-10-10,West,Pune,Electronics,Laptop,Aman,3,45951.74,0.1,124069.7,38627.66,3.7,Debit Card,Oct,10,31.13
+1613,2025-07-17,West,Ahmedabad,Electronics,Smartphone,Neha,2,47186.92,0.15,80217.76,23695.76,3.6,Net Banking,Jul,7,29.54
+1614,2025-08-12,North,Chandigarh,Electronics,Smartphone,Priya,5,20427.15,0.1,91922.18,18720.67,4.7,UPI,Aug,8,20.37
+1615,2025-12-04,North,Delhi,Office,Office Chair,Rohit,8,14071.46,0.05,106943.1,23389.07,4.4,Credit Card,Dec,12,21.87
+1616,2025-01-15,South,Bengaluru,Electronics,Laptop,Simran,2,69284.78,0.05,131641.08,30417.82,4.4,Debit Card,Jan,1,23.11
+1617,2025-11-02,North,Lucknow,Accessories,Power Bank,Simran,2,2308.23,0.0,4616.46,783.76,3.8,Credit Card,Nov,11,16.98
+1618,2025-07-21,East,Patna,Electronics,Smartwatch,Arjun,5,10873.37,0.1,48930.17,12658.97,4.4,Debit Card,Jul,7,25.87
+1619,2025-01-21,West,Ahmedabad,Electronics,Smartphone,Arjun,4,33219.64,0.05,126234.63,40426.08,3.3,Credit Card,Jan,1,32.02
+1620,2025-05-01,West,Mumbai,Office,Monitor,Simran,3,9426.3,0.05,26864.96,7827.0,3.7,UPI,May,5,29.13
+1621,2025-08-02,North,Chandigarh,Electronics,Laptop,Neha,7,59924.6,0.1,377524.98,124421.56,3.7,UPI,Aug,8,32.96
+1622,2025-12-10,East,Ranchi,Electronics,Smartwatch,Priya,3,17030.96,0.1,45983.59,15914.99,4.6,Net Banking,Dec,12,34.61
+1623,2025-11-09,West,Surat,Office,Keyboard,Neha,3,4544.23,0.1,12269.42,4396.13,3.5,UPI,Nov,11,35.83
+1624,2025-04-28,North,Chandigarh,Electronics,Smartwatch,Neha,1,14479.02,0.05,13755.07,3509.65,3.2,Credit Card,Apr,4,25.52
+1625,2025-10-20,West,Ahmedabad,Home Appliances,Microwave,Aman,4,12500.83,0.0,50003.32,16883.84,4.1,Credit Card,Oct,10,33.77
+1626,2025-11-19,South,Hyderabad,Home Appliances,Air Cooler,Aman,4,7909.91,0.1,28475.68,4896.76,2.9,Net Banking,Nov,11,17.2
+1627,2025-10-17,East,Bhubaneswar,Home Appliances,Microwave,Rohit,8,16100.74,0.05,122365.62,46189.06,4.2,Net Banking,Oct,10,37.75
+1628,2025-12-02,South,Chennai,Home Appliances,Microwave,Neha,4,7558.33,0.1,27209.99,4878.48,3.6,UPI,Dec,12,17.93
+1629,2025-12-05,West,Ahmedabad,Electronics,Smartphone,Neha,2,48229.14,0.0,96458.28,16662.82,4.5,Net Banking,Dec,12,17.27
+1630,2025-07-20,East,Kolkata,Home Appliances,Washing Machine,Priya,8,58541.28,0.05,444913.73,130139.07,3.9,Cash,Jul,7,29.25
+1631,2025-05-07,West,Ahmedabad,Home Appliances,Refrigerator,Arjun,1,57112.33,0.05,54256.71,18773.47,4.1,UPI,May,5,34.6
+1632,2025-03-28,South,Hyderabad,Office,Monitor,Neha,1,31438.65,0.05,29866.72,6532.07,3.6,Debit Card,Mar,3,21.87
+1633,2025-10-29,North,Chandigarh,Home Appliances,Microwave,Priya,6,16467.82,0.05,93866.57,25686.53,3.3,Credit Card,Oct,10,27.36
+1634,2025-09-30,West,Pune,Office,Office Chair,Aman,1,11329.09,0.15,9629.73,1987.11,3.3,Credit Card,Sep,9,20.64
+1635,2025-07-16,North,Chandigarh,Office,Printer,Neha,1,19552.24,0.05,18574.63,5086.47,3.4,Debit Card,Jul,7,27.38
+1636,2025-06-26,North,Lucknow,Home Appliances,Air Cooler,Simran,2,12104.47,0.0,24208.94,8469.03,4.7,Credit Card,Jun,6,34.98
+1637,2025-09-10,South,Kochi,Electronics,Smartwatch,Neha,3,12590.06,0.15,32104.65,5841.13,4.0,Debit Card,Sep,9,18.19
+1638,2025-04-03,West,Ahmedabad,Home Appliances,Air Cooler,Arjun,7,7785.7,0.15,46324.92,6836.6,4.7,Credit Card,Apr,4,14.76
+1639,2025-12-20,West,Ahmedabad,Electronics,Laptop,Anjali,1,65957.65,0.1,59361.88,13590.21,4.5,Debit Card,Dec,12,22.89
+1640,2025-02-02,West,Surat,Office,Keyboard,Aman,8,4722.75,0.1,34003.8,8630.68,3.7,Debit Card,Feb,2,25.38
+1641,2025-01-31,West,Pune,Accessories,Mouse,Aman,3,851.55,0.0,2554.65,819.54,5.0,Credit Card,Jan,1,32.08
+1642,2025-06-16,North,Jaipur,Home Appliances,Air Cooler,Simran,3,10963.99,0.1,29602.77,10250.8,3.7,Credit Card,Jun,6,34.63
+1643,2025-06-04,South,Hyderabad,Accessories,Mouse,Anjali,3,2178.94,0.15,5556.3,1333.87,4.2,Credit Card,Jun,6,24.01
+1644,2025-06-15,South,Bengaluru,Accessories,USB Cable,Neha,4,368.69,0.15,1253.55,357.2,4.3,UPI,Jun,6,28.5
+1645,2025-06-25,South,Bengaluru,Office,Keyboard,Aman,2,2872.0,0.15,4882.4,1694.42,4.6,UPI,Jun,6,34.7
+1646,2025-07-29,South,Bengaluru,Electronics,Smartphone,Priya,7,19777.6,0.15,117676.72,19817.64,3.1,Credit Card,Jul,7,16.84
+1647,2025-03-11,East,Kolkata,Home Appliances,Washing Machine,Aman,8,26793.23,0.1,192911.26,40265.11,4.5,UPI,Mar,3,20.87
+1648,2025-06-27,West,Pune,Home Appliances,Microwave,Simran,4,11322.47,0.15,38496.4,5418.61,3.4,Credit Card,Jun,6,14.08
+1649,2025-01-23,West,Ahmedabad,Electronics,Laptop,Rahul,6,63257.15,0.1,341588.61,49306.5,4.5,Net Banking,Jan,1,14.43
+1650,2025-12-06,East,Kolkata,Home Appliances,Microwave,Simran,1,10920.96,0.1,9828.86,2182.91,4.3,Cash,Dec,12,22.21
+1651,2025-11-22,West,Pune,Office,Office Chair,Anjali,8,15342.64,0.1,110467.01,22103.63,4.5,Credit Card,Nov,11,20.01
+1652,2025-03-24,West,Surat,Home Appliances,Washing Machine,Neha,3,40711.27,0.05,116027.12,24188.51,4.9,Credit Card,Mar,3,20.85
+1653,2025-11-23,South,Bengaluru,Home Appliances,Refrigerator,Rohit,8,30878.55,0.05,234676.98,80997.82,4.4,Credit Card,Nov,11,34.51
+1654,2025-10-07,North,Chandigarh,Office,Office Chair,Anjali,1,20429.47,0.05,19408.0,5750.03,4.1,Net Banking,Oct,10,29.63
+1655,2025-03-21,West,Pune,Office,Keyboard,Anjali,6,4375.1,0.15,22313.01,4584.9,3.7,Debit Card,Mar,3,20.55
+1656,2025-03-18,West,Mumbai,Electronics,Headphones,Anjali,8,1744.12,0.15,11860.02,2928.13,3.7,Net Banking,Mar,3,24.69
+1657,2025-03-02,North,Delhi,Electronics,Smartphone,Priya,3,33486.38,0.05,95436.18,22363.22,4.4,Net Banking,Mar,3,23.43
+1658,2025-10-13,South,Bengaluru,Office,Printer,Aman,2,18564.02,0.1,33415.24,6680.87,3.8,UPI,Oct,10,19.99
+1659,2025-12-06,South,Hyderabad,Office,Monitor,Aman,1,15700.72,0.0,15700.72,3121.56,3.6,Credit Card,Dec,12,19.88
+1660,2025-09-17,South,Kochi,Electronics,Smartphone,Anjali,1,28617.89,0.1,25756.1,6388.97,3.8,Credit Card,Sep,9,24.81
+1661,2025-08-16,East,Bhubaneswar,Office,Office Chair,Simran,5,6200.16,0.05,29450.76,7170.05,3.9,Debit Card,Aug,8,24.35
+1662,2025-04-23,South,Bengaluru,Electronics,Laptop,Arjun,8,80573.11,0.0,644584.88,137406.96,4.2,Debit Card,Apr,4,21.32
+1663,2025-04-04,South,Hyderabad,Electronics,Smartwatch,Arjun,3,14421.17,0.1,38937.16,9810.79,3.2,Cash,Apr,4,25.2
+1664,2025-08-14,North,Lucknow,Accessories,Webcam,Aman,3,8524.28,0.05,24294.2,8726.0,4.8,Credit Card,Aug,8,35.92
+1665,2025-05-14,East,Bhubaneswar,Office,Office Chair,Neha,7,16803.42,0.1,105861.55,21795.58,4.0,Credit Card,May,5,20.59
+1666,2025-07-12,West,Surat,Electronics,Smartphone,Rohit,2,41793.77,0.1,75228.79,20676.87,3.6,Cash,Jul,7,27.49
+1667,2025-10-16,West,Mumbai,Office,Office Chair,Rohit,7,14128.27,0.1,89008.1,31998.71,5.0,Debit Card,Oct,10,35.95
+1668,2025-07-17,West,Ahmedabad,Home Appliances,Refrigerator,Rohit,2,65436.86,0.05,124330.03,20621.74,3.9,Credit Card,Jul,7,16.59
+1669,2025-03-23,South,Kochi,Home Appliances,Air Cooler,Rahul,2,11015.62,0.0,22031.24,8025.12,4.3,Credit Card,Mar,3,36.43
+1670,2025-08-01,West,Ahmedabad,Electronics,Smartwatch,Anjali,6,7646.01,0.05,43582.26,8269.9,5.0,UPI,Aug,8,18.98
+1671,2025-09-27,West,Ahmedabad,Electronics,Headphones,Arjun,8,5085.06,0.1,36612.43,11687.85,4.8,Debit Card,Sep,9,31.92
+1672,2025-03-16,West,Ahmedabad,Home Appliances,Refrigerator,Neha,7,25725.61,0.05,171075.31,37018.31,5.0,UPI,Mar,3,21.64
+1673,2025-07-06,West,Surat,Office,Monitor,Simran,2,15664.71,0.1,28196.48,6235.75,4.7,UPI,Jul,7,22.12
+1674,2025-08-19,North,Lucknow,Electronics,Smartphone,Anjali,1,48604.23,0.15,41313.6,10294.52,3.8,Debit Card,Aug,8,24.92
+1675,2025-02-14,North,Delhi,Home Appliances,Washing Machine,Anjali,3,53302.29,0.0,159906.87,54855.86,3.5,Credit Card,Feb,2,34.3
+1676,2025-02-06,West,Pune,Home Appliances,Refrigerator,Simran,6,50878.17,0.05,290005.57,103958.81,4.5,Net Banking,Feb,2,35.85
+1677,2025-08-27,South,Chennai,Electronics,Smartphone,Arjun,4,26817.65,0.1,96543.54,20263.35,3.5,Debit Card,Aug,8,20.99
+1678,2025-01-28,East,Patna,Home Appliances,Refrigerator,Arjun,1,64699.26,0.0,64699.26,9169.2,4.0,Credit Card,Jan,1,14.17
+1679,2025-11-16,South,Hyderabad,Electronics,Smartwatch,Priya,1,9468.54,0.0,9468.54,1518.37,3.7,Credit Card,Nov,11,16.04
+1680,2025-03-11,North,Jaipur,Office,Printer,Anjali,4,19875.3,0.05,75526.14,12725.29,4.1,UPI,Mar,3,16.85
+1681,2025-03-26,West,Pune,Electronics,Smartwatch,Arjun,8,9162.38,0.0,73299.04,27589.36,4.5,UPI,Mar,3,37.64
+1682,2025-10-22,East,Patna,Electronics,Laptop,Neha,7,63001.33,0.15,374857.91,70015.06,3.2,Cash,Oct,10,18.68
+1683,2025-08-19,West,Pune,Electronics,Laptop,Aman,8,59261.09,0.05,450384.28,143619.08,5.0,Credit Card,Aug,8,31.89
+1684,2025-05-03,West,Mumbai,Office,Monitor,Arjun,5,30255.24,0.05,143712.39,27914.86,4.7,UPI,May,5,19.42
+1685,2025-01-20,West,Pune,Electronics,Smartwatch,Simran,2,10799.79,0.15,18359.64,3849.13,5.0,Net Banking,Jan,1,20.97
+1686,2025-10-05,North,Jaipur,Electronics,Smartwatch,Rohit,4,5809.83,0.2,18591.46,5771.12,2.9,Cash,Oct,10,31.04
+1687,2025-02-22,South,Chennai,Accessories,USB Cable,Aman,6,559.8,0.1,3022.92,1033.07,3.9,Credit Card,Feb,2,34.17
+1688,2025-11-22,North,Jaipur,Home Appliances,Microwave,Anjali,5,20626.15,0.1,92817.68,32881.66,3.4,Credit Card,Nov,11,35.43
+1689,2025-06-02,West,Surat,Home Appliances,Air Cooler,Neha,3,16908.07,0.15,43115.58,13963.35,4.5,UPI,Jun,6,32.39
+1690,2025-05-24,North,Delhi,Home Appliances,Refrigerator,Neha,8,57977.73,0.05,440630.75,76924.42,3.6,Credit Card,May,5,17.46
+1691,2025-08-18,North,Chandigarh,Office,Printer,Arjun,1,24646.37,0.0,24646.37,6197.12,4.1,Debit Card,Aug,8,25.14
+1692,2025-10-12,West,Ahmedabad,Office,Printer,Arjun,2,27613.43,0.0,55226.86,10362.24,4.8,Credit Card,Oct,10,18.76
+1693,2025-09-10,North,Chandigarh,Office,Keyboard,Priya,7,1828.79,0.05,12161.45,3821.37,3.8,Net Banking,Sep,9,31.42
+1694,2025-06-14,North,Chandigarh,Electronics,Headphones,Rohit,4,3781.28,0.05,14368.86,2319.13,4.8,Debit Card,Jun,6,16.14
+1695,2025-04-04,West,Surat,Electronics,Smartwatch,Neha,4,11271.27,0.1,40576.57,9028.98,3.3,Debit Card,Apr,4,22.25
+1696,2025-04-12,East,Patna,Home Appliances,Microwave,Neha,1,7801.88,0.05,7411.79,2252.13,3.7,Debit Card,Apr,4,30.39
+1697,2025-07-24,West,Mumbai,Home Appliances,Air Cooler,Anjali,8,6563.57,0.05,49883.13,8393.51,4.3,Net Banking,Jul,7,16.83
+1698,2025-07-28,South,Kochi,Electronics,Laptop,Simran,8,81872.92,0.1,589485.02,165483.36,3.7,UPI,Jul,7,28.07
+1699,2025-02-18,East,Kolkata,Accessories,Webcam,Anjali,7,6315.83,0.05,42000.27,8991.74,3.6,UPI,Feb,2,21.41
+1700,2025-08-18,East,Kolkata,Home Appliances,Microwave,Neha,6,9512.06,0.15,48511.51,9454.97,4.0,UPI,Aug,8,19.49
+1701,2025-05-30,East,Ranchi,Home Appliances,Refrigerator,Aman,7,62914.05,0.15,374338.6,138629.74,3.8,Cash,May,5,37.03
+1702,2025-09-28,South,Hyderabad,Electronics,Smartphone,Rohit,7,50540.11,0.1,318402.69,51333.37,4.7,Credit Card,Sep,9,16.12
+1703,2025-11-17,North,Lucknow,Home Appliances,Refrigerator,Arjun,1,59504.58,0.05,56529.35,16785.48,3.5,UPI,Nov,11,29.69
+1704,2025-06-16,East,Patna,Home Appliances,Refrigerator,Simran,5,26639.14,0.0,133195.7,39221.19,4.5,Debit Card,Jun,6,29.45
+1705,2025-04-10,West,Ahmedabad,Accessories,Mouse,Rahul,5,1969.89,0.0,9849.45,2010.78,4.5,Credit Card,Apr,4,20.42
+1706,2025-05-20,West,Pune,Home Appliances,Refrigerator,Simran,1,63833.38,0.15,54258.37,15477.0,3.4,Debit Card,May,5,28.52
+1707,2025-11-02,West,Mumbai,Office,Office Chair,Arjun,1,5406.82,0.0,5406.82,1473.81,3.8,Credit Card,Nov,11,27.26
+1708,2025-04-28,South,Kochi,Accessories,USB Cable,Priya,2,733.71,0.15,1247.31,191.59,4.6,Credit Card,Apr,4,15.36
+1709,2025-09-27,East,Patna,Office,Keyboard,Rohit,2,2368.82,0.0,4737.64,1592.31,3.6,Debit Card,Sep,9,33.61
+1710,2025-12-28,West,Surat,Home Appliances,Air Cooler,Rohit,2,16493.0,0.1,29687.4,8890.0,3.0,Debit Card,Dec,12,29.95
+1711,2025-09-26,South,Kochi,Electronics,Laptop,Arjun,3,74429.74,0.05,212124.76,78674.05,4.1,Debit Card,Sep,9,37.09
+1712,2025-01-17,North,Jaipur,Home Appliances,Washing Machine,Aman,7,53857.41,0.05,358151.78,59618.03,4.2,UPI,Jan,1,16.65
+1713,2025-11-26,North,Lucknow,Electronics,Smartphone,Rohit,2,40556.33,0.15,68945.76,19317.27,4.3,Credit Card,Nov,11,28.02
+1714,2025-08-01,South,Kochi,Electronics,Headphones,Anjali,2,1647.64,0.1,2965.75,1046.36,4.2,Debit Card,Aug,8,35.28
+1715,2025-10-27,West,Ahmedabad,Home Appliances,Washing Machine,Simran,6,51094.79,0.05,291240.3,87989.05,4.1,Credit Card,Oct,10,30.21
+1716,2025-01-30,North,Chandigarh,Electronics,Headphones,Rahul,1,7094.62,0.2,5675.7,1153.86,4.2,Debit Card,Jan,1,20.33
+1717,2025-10-04,West,Surat,Electronics,Laptop,Priya,8,77398.18,0.15,526307.62,136125.51,4.0,Debit Card,Oct,10,25.86
+1718,2025-08-11,South,Chennai,Electronics,Smartphone,Neha,6,33866.68,0.05,193040.08,58787.62,3.8,Credit Card,Aug,8,30.45
+1719,2025-01-26,West,Mumbai,Office,Printer,Priya,5,21053.54,0.15,89477.55,24160.66,3.6,Credit Card,Jan,1,27.0
+1720,2025-02-20,South,Hyderabad,Home Appliances,Air Cooler,Aman,4,11712.68,0.1,42165.65,11407.33,3.7,,Feb,2,27.05
+1721,2025-09-30,West,Mumbai,Office,Printer,Rahul,1,18166.45,0.15,15441.48,3671.73,4.1,Credit Card,Sep,9,23.78
+1722,2025-01-27,South,Chennai,Office,Office Chair,Simran,7,21254.66,0.05,141343.49,46092.92,2.8,Credit Card,Jan,1,32.61
+1723,2025-04-24,West,Ahmedabad,Electronics,Smartphone,Neha,1,15557.75,0.15,13224.09,4442.51,3.8,Credit Card,Apr,4,33.59
+1724,2025-08-19,South,Bengaluru,Accessories,Mouse,Arjun,6,1723.69,0.15,8790.82,3122.12,3.3,UPI,Aug,8,35.52
+1725,2025-09-01,North,Lucknow,Accessories,USB Cable,Priya,4,610.62,0.05,2320.36,383.28,4.0,Credit Card,Sep,9,16.52
+1726,2025-01-10,East,Patna,Home Appliances,Refrigerator,Simran,7,52592.67,0.0,368148.69,73304.54,4.1,Net Banking,Jan,1,19.91
+1727,2025-11-16,North,Chandigarh,Home Appliances,Microwave,Arjun,6,19381.87,0.1,104662.1,18099.74,4.3,Cash,Nov,11,17.29
+1728,2025-08-23,North,Jaipur,Office,Keyboard,Arjun,4,3075.05,0.2,9840.16,1417.72,3.9,Net Banking,Aug,8,14.41
+1729,2025-05-19,South,Bengaluru,Office,Printer,Aman,7,14515.78,0.0,101610.46,33942.21,3.9,Credit Card,May,5,33.4
+1730,2025-10-19,North,Chandigarh,Electronics,Smartwatch,Rohit,1,3611.84,0.05,3431.25,1226.01,2.8,Debit Card,Oct,10,35.73
+1731,2025-10-16,East,Bhubaneswar,Electronics,Smartwatch,Simran,7,12149.52,0.15,72289.64,12608.26,3.0,Net Banking,Oct,10,17.44
+1732,2025-03-30,North,Delhi,Electronics,Smartphone,Anjali,3,50519.09,0.1,136401.54,39912.58,4.5,Debit Card,Mar,3,29.26
+1733,2025-05-25,South,Kochi,Home Appliances,Refrigerator,Neha,4,26826.36,0.05,101940.17,21271.22,2.7,UPI,May,5,20.87
+1734,2025-09-28,West,Ahmedabad,Home Appliances,Washing Machine,Anjali,8,47403.19,0.0,379225.52,84499.9,3.8,Credit Card,Sep,9,22.28
+1735,2025-07-20,North,Delhi,Office,Office Chair,Rohit,6,19057.33,0.15,97192.38,19605.69,3.4,UPI,Jul,7,20.17
+1736,2025-02-01,East,Patna,Accessories,Mouse,Rohit,5,609.84,0.05,2896.74,1066.15,4.5,UPI,Feb,2,36.81
+1737,2025-06-08,North,Chandigarh,Home Appliances,Washing Machine,Rahul,1,35292.53,0.1,31763.28,10028.75,3.2,Debit Card,Jun,6,31.57
+1738,2025-10-10,South,Bengaluru,Electronics,Smartwatch,Neha,2,10939.15,0.0,21878.3,4749.58,2.7,UPI,Oct,10,21.71
+1739,2025-05-30,East,Patna,Office,Printer,Aman,3,22059.73,0.15,56252.31,14893.79,4.0,Credit Card,May,5,26.48
+1740,2025-01-02,South,Kochi,Electronics,Smartphone,Rahul,1,24828.52,0.0,24828.52,6292.67,2.8,Credit Card,Jan,1,25.34
+1741,2025-01-07,North,Delhi,Home Appliances,Washing Machine,Simran,7,59509.8,0.1,374911.74,86775.41,4.4,UPI,Jan,1,23.15
+1742,2025-10-14,North,Jaipur,Home Appliances,Washing Machine,Rahul,3,32572.25,0.15,83059.24,28999.38,3.9,UPI,Oct,10,34.91
+1743,2025-11-01,South,Bengaluru,Office,Keyboard,Rohit,6,2716.87,0.05,15486.16,5078.91,4.3,Credit Card,Nov,11,32.8
+1744,2025-02-14,North,Delhi,Electronics,Smartwatch,Anjali,4,10922.79,0.05,41506.6,13850.08,3.4,UPI,Feb,2,33.37
+1745,2025-08-20,South,Kochi,Home Appliances,Refrigerator,Neha,5,31681.74,0.05,150488.27,53551.43,4.7,Debit Card,Aug,8,35.59
+1746,2025-05-09,South,Bengaluru,Home Appliances,Microwave,Priya,3,7345.71,0.1,19833.42,3439.22,3.4,UPI,May,5,17.34
+1747,2025-07-08,West,Pune,Electronics,Smartphone,Rahul,1,44405.24,0.05,42184.98,8862.75,3.2,Debit Card,Jul,7,21.01
+1748,2025-08-11,East,Kolkata,Home Appliances,Washing Machine,Priya,1,44952.19,0.0,44952.19,13945.37,4.3,Net Banking,Aug,8,31.02
+1749,2025-03-02,South,Chennai,Home Appliances,Washing Machine,Simran,3,45216.46,0.05,128866.91,37419.51,4.7,Debit Card,Mar,3,29.04
+1750,2025-06-10,West,Pune,Electronics,Headphones,Arjun,6,4686.7,0.1,25308.18,4430.76,3.9,UPI,Jun,6,17.51
+1751,2025-03-18,South,Chennai,Electronics,Laptop,Aman,7,64775.94,0.1,408088.42,130625.05,4.2,Net Banking,Mar,3,32.01
+1752,2025-11-23,North,Jaipur,Office,Keyboard,Arjun,2,3148.77,0.05,5982.66,1406.76,4.2,Credit Card,Nov,11,23.51
+1753,2025-05-05,East,Ranchi,Home Appliances,Refrigerator,Arjun,5,30629.0,0.15,130173.25,42428.98,3.5,Net Banking,May,5,32.59
+1754,2025-10-16,North,Chandigarh,Accessories,Power Bank,Priya,2,3877.13,0.1,6978.83,1277.56,4.6,UPI,Oct,10,18.31
+1755,2025-11-17,West,Ahmedabad,Electronics,Smartphone,Arjun,3,33749.8,0.2,80999.52,12679.53,4.5,UPI,Nov,11,15.65
+1756,2025-05-21,South,Kochi,Electronics,Headphones,Rohit,6,6884.36,0.1,37175.54,6628.17,4.6,Debit Card,May,5,17.83
+1757,2025-03-13,South,Bengaluru,Electronics,Laptop,Priya,6,47754.75,0.05,272202.08,54544.53,4.1,UPI,Mar,3,20.04
+1758,2025-12-16,East,Patna,Accessories,USB Cable,Arjun,8,675.61,0.05,5134.64,1174.08,4.4,Credit Card,Dec,12,22.87
+1759,2025-06-22,North,Chandigarh,Accessories,Webcam,Anjali,5,1714.28,0.0,8571.4,1774.73,4.6,Net Banking,Jun,6,20.71
+1760,2025-02-26,West,Pune,Electronics,Smartwatch,Priya,6,10905.65,0.1,58890.51,18165.99,4.1,Credit Card,Feb,2,30.85
+1761,2025-12-14,East,Ranchi,Office,Printer,Anjali,5,22450.92,0.1,101029.14,22000.29,4.0,Credit Card,Dec,12,21.78
+1762,2025-05-05,East,Kolkata,Home Appliances,Refrigerator,Simran,3,62799.92,0.15,160139.8,22512.48,5.0,Net Banking,May,5,14.06
+1763,2025-05-16,North,Delhi,Office,Keyboard,Arjun,2,3572.48,0.15,6073.22,1852.27,4.3,Net Banking,May,5,30.5
+1764,2025-05-15,East,Kolkata,Electronics,Laptop,Arjun,6,82827.16,0.05,472114.81,128595.63,4.4,UPI,May,5,27.24
+1765,2025-08-17,West,Mumbai,Electronics,Smartwatch,Neha,1,11270.88,0.1,10143.79,3009.17,3.5,UPI,Aug,8,29.67
+1766,2025-01-29,West,Surat,Electronics,Smartwatch,Neha,3,7546.51,0.15,19243.6,3235.47,4.9,Net Banking,Jan,1,16.81
+1767,2025-08-25,North,Lucknow,Electronics,Laptop,Priya,1,88845.73,0.05,84403.44,26751.97,4.4,Credit Card,Aug,8,31.7
+1768,2025-02-18,South,Chennai,Office,Monitor,Priya,6,11981.23,0.1,64698.64,11978.42,3.6,Cash,Feb,2,18.51
+1769,2025-09-17,North,Lucknow,Home Appliances,Microwave,Anjali,7,19749.06,0.1,124419.08,24051.37,2.9,UPI,Sep,9,19.33
+1770,2025-08-01,East,Ranchi,Home Appliances,Refrigerator,Priya,5,59639.75,0.05,283288.81,41407.42,4.1,Net Banking,Aug,8,14.62
+1771,2025-06-03,West,Mumbai,Accessories,Mouse,Rohit,8,1093.94,0.15,7438.79,1880.75,3.9,UPI,Jun,6,25.28
+1772,2025-12-04,West,Mumbai,Office,Office Chair,Rahul,2,21756.83,0.1,39162.29,13551.52,5.0,Net Banking,Dec,12,34.6
+1773,2025-05-23,North,Lucknow,Home Appliances,Washing Machine,Priya,1,56107.36,0.05,53301.99,7504.71,4.5,Credit Card,May,5,14.08
+1774,2025-12-05,East,Ranchi,Home Appliances,Microwave,Neha,5,19611.78,0.05,93155.95,25625.22,4.8,UPI,Dec,12,27.51
+1775,2025-04-22,North,Lucknow,Electronics,Smartphone,Anjali,5,18112.06,0.2,72448.24,17896.6,4.3,UPI,Apr,4,24.7
+1776,2025-07-02,South,Hyderabad,Home Appliances,Air Cooler,Rohit,4,12329.48,0.2,39454.34,11345.53,4.2,Credit Card,Jul,7,28.76
+1777,2025-11-22,East,Bhubaneswar,Electronics,Smartwatch,Arjun,8,11487.43,0.1,82709.5,28175.52,3.6,Credit Card,Nov,11,34.07
+1778,2025-10-08,North,Delhi,Electronics,Laptop,Arjun,4,50788.08,0.1,182837.09,63853.09,4.7,Credit Card,Oct,10,34.92
+1779,2025-06-19,West,Pune,Accessories,USB Cable,Rohit,4,1086.41,0.0,4345.64,1566.92,4.5,Cash,Jun,6,36.06
+1780,2025-01-17,East,Bhubaneswar,Home Appliances,Refrigerator,Anjali,7,54161.42,0.1,341216.95,71620.16,4.2,UPI,Jan,1,20.99
+1781,2025-01-05,South,Hyderabad,Office,Printer,Rohit,3,25476.01,0.05,72606.63,11338.7,3.3,Debit Card,Jan,1,15.62
+1782,2025-02-09,South,Hyderabad,Electronics,Smartphone,Priya,5,33512.81,0.1,150807.64,37438.93,4.6,UPI,Feb,2,24.83
+1783,2025-08-22,East,Ranchi,Electronics,Smartwatch,Neha,7,17021.23,0.1,107233.75,35947.02,4.6,Credit Card,Aug,8,33.52
+1784,2025-11-29,South,Bengaluru,Electronics,Smartwatch,Arjun,2,6338.06,0.05,12042.31,4515.65,3.7,UPI,Nov,11,37.5
+1785,2025-11-12,South,Bengaluru,Electronics,Laptop,Rohit,2,71399.08,0.15,121378.44,19732.91,3.0,Credit Card,Nov,11,16.26
+1786,2025-03-12,West,Mumbai,Accessories,Webcam,Priya,5,8580.71,0.05,40758.37,11649.9,4.6,Credit Card,Mar,3,28.58
+1787,2025-04-24,West,Pune,Accessories,Power Bank,Neha,3,2918.01,0.1,7878.63,1685.65,4.6,Credit Card,Apr,4,21.4
+1788,2025-01-13,North,Jaipur,Office,Printer,Arjun,3,21134.44,0.15,53892.82,20048.26,3.9,Net Banking,Jan,1,37.2
+1789,2025-10-25,East,Patna,Accessories,Power Bank,Rohit,2,2386.09,0.1,4294.96,1211.64,4.5,Credit Card,Oct,10,28.21
+1790,2025-03-21,North,Chandigarh,Office,Monitor,Rohit,4,18115.53,0.05,68839.01,20445.26,4.3,Credit Card,Mar,3,29.7
+1791,2025-04-24,West,Ahmedabad,Office,Office Chair,Simran,2,22841.49,0.15,38830.53,14611.64,3.3,Credit Card,Apr,4,37.63
+1792,2025-06-15,West,Pune,Home Appliances,Air Cooler,Rohit,5,12770.34,0.15,54273.94,17888.07,3.9,Credit Card,Jun,6,32.96
+1793,2025-04-11,South,Kochi,Accessories,Power Bank,Arjun,4,3365.26,0.1,12114.94,3199.28,3.3,Credit Card,Apr,4,26.41
+1794,2025-11-03,West,Ahmedabad,Accessories,Webcam,Rohit,5,1834.96,0.0,9174.8,1733.52,3.1,Credit Card,Nov,11,18.89
+1795,2025-08-23,East,Patna,Home Appliances,Refrigerator,Anjali,1,55587.66,0.05,52808.28,11441.44,5.0,Debit Card,Aug,8,21.67
+1796,2025-02-20,South,Hyderabad,Accessories,Power Bank,Aman,8,2811.34,0.0,22490.72,4110.58,3.5,Debit Card,Feb,2,18.28
+1797,2025-03-20,North,Lucknow,Electronics,Laptop,Arjun,6,71336.74,0.15,363817.37,134031.1,5.0,UPI,Mar,3,36.84
+1798,2025-08-24,West,Surat,Office,Keyboard,Anjali,2,3553.06,0.2,5684.9,2073.95,4.6,Credit Card,Aug,8,36.48
+1799,2025-02-07,West,Ahmedabad,Accessories,Power Bank,Anjali,6,3461.04,0.05,19727.93,3882.58,3.2,Net Banking,Feb,2,19.68
+1800,2025-04-03,North,Lucknow,Electronics,Smartphone,Simran,3,37977.62,0.15,96842.93,13961.21,4.4,Debit Card,Apr,4,14.42
